@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./server
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - JWT_SECRET=${JWT_SECRET:-smart-city-jwt-secret}
+      - FRONTEND_URL=${FRONTEND_URL:-http://localhost:5173}
+      - NODE_ENV=production
+    volumes:
+      - ./server/logs:/app/logs
+      - ./server/models:/app/models
+      - ./server/data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+
+  # Optional: Add PostgreSQL for production
+  db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_USER=smartcity
+      - POSTGRES_PASSWORD=${DB_PASSWORD:-smartcity123}
+      - POSTGRES_DB=smartcity
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

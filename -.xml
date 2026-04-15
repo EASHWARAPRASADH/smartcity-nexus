@@ -1,0 +1,1546 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pdf2xml SYSTEM "pdf2xml.dtd">
+
+<pdf2xml producer="poppler" version="26.01.0">
+<page number="1" position="absolute" top="0" left="0" height="1188" width="918">
+	<fontspec id="0" size="21" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+	<fontspec id="1" size="18" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+	<fontspec id="2" size="18" family="BCDFEE+TimesNewRomanPS" color="#000000"/>
+<image top="638" left="265" width="426" height="146" src="--1_1.jpg"/>
+<text top="113" left="238" width="485" height="23" font="0"><b>SOCIAL MEDIA SENTIMENT &amp; BRAND SAFETY </b></text>
+<text top="158" left="412" width="137" height="20" font="1"><b>MINI PROJECT </b></text>
+<text top="199" left="430" width="97" height="20" font="2"><i><b>Submitted by</b></i></text>
+<text top="199" left="526" width="5" height="20" font="1"><b> </b></text>
+<text top="239" left="478" width="5" height="20" font="1"><b> </b></text>
+<text top="279" left="109" width="100" height="20" font="1"><b>Dhanusri S   </b></text>
+<text top="319" left="109" width="90" height="20" font="1"><b>Priyanka S </b></text>
+<text top="359" left="109" width="99" height="20" font="1"><b>Ananya MV </b></text>
+<text top="279" left="579" width="194" height="20" font="1"><b>Register NO: 23UCC012 </b></text>
+<text top="319" left="579" width="194" height="20" font="1"><b>Register NO: 23UCC034 </b></text>
+<text top="359" left="579" width="194" height="20" font="1"><b>Register NO: 23UCC006 </b></text>
+<text top="399" left="478" width="5" height="20" font="1"><b> </b></text>
+<text top="439" left="394" width="167" height="20" font="2"><i><b>Under the guidance of</b></i></text>
+<text top="439" left="561" width="5" height="20" font="1"><b> </b></text>
+<text top="479" left="404" width="152" height="20" font="1"><b>Mrs. T.Sivaranjani </b></text>
+<text top="519" left="273" width="409" height="20" font="2"><i><b>in partial fulfillment of the requirements for the degree</b></i></text>
+<text top="519" left="682" width="5" height="20" font="1"><b> </b></text>
+<text top="559" left="470" width="15" height="20" font="2"><i><b>of</b></i></text>
+<text top="559" left="485" width="5" height="20" font="1"><b> </b></text>
+<text top="599" left="344" width="273" height="20" font="1"><b>BACHELOR OF TECHNOLOGY </b></text>
+<text top="769" left="691" width="5" height="20" font="1"><b> </b></text>
+<text top="805" left="478" width="5" height="20" font="1"><b> </b></text>
+<text top="845" left="170" width="620" height="20" font="1"><b>DEPARTMENT OF COMPUTER AND COMMUNICATION ENGINEERING </b></text>
+<text top="885" left="234" width="492" height="20" font="1"><b>SRI MANAKULA VINAYAGAR ENGINEERING COLLEGE </b></text>
+<text top="925" left="366" width="228" height="20" font="1"><b>(An Autonomous Institution) </b></text>
+<text top="965" left="310" width="340" height="20" font="1"><b>MADAGADIPET, PUDUCHERRY - 05107 </b></text>
+<text top="1005" left="430" width="101" height="20" font="1"><b>APRIL 2026 </b></text>
+<text top="1045" left="95" width="5" height="20" font="1"><b> </b></text>
+<text top="1085" left="95" width="5" height="20" font="1"><b> </b></text>
+<text top="1125" left="95" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="2" position="absolute" top="0" left="0" height="1188" width="918">
+	<fontspec id="3" size="18" family="BCDGEE+TimesNewRomanPSMT" color="#000000"/>
+	<fontspec id="4" size="15" family="BCDGEE+TimesNewRomanPSMT" color="#000000"/>
+	<fontspec id="5" size="22" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+	<fontspec id="6" size="19" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+	<fontspec id="7" size="18" family="BCDHEE+TimesNewRomanPSMT" color="#000000"/>
+	<fontspec id="8" size="22" family="BCDGEE+TimesNewRomanPSMT" color="#000000"/>
+	<fontspec id="9" size="25" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+	<fontspec id="10" size="15" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+	<fontspec id="11" size="16" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+<image top="142" left="122" width="711" height="84" src="--2_1.jpg"/>
+<text top="113" left="95" width="5" height="20" font="3"> </text>
+<text top="213" left="833" width="4" height="17" font="4"> </text>
+<text top="236" left="95" width="5" height="24" font="5"><b> </b></text>
+<text top="270" left="126" width="672" height="22" font="6"><b>DEPARTMENT OF COMPUTER AND COMMUNICATION ENGINEERING </b></text>
+<text top="302" left="95" width="5" height="22" font="6"><b> </b></text>
+<text top="333" left="95" width="5" height="22" font="6"><b> </b></text>
+<text top="364" left="347" width="229" height="20" font="1"><b>BONAFIDE CERTIFICATE </b></text>
+<text top="394" left="95" width="5" height="22" font="6"><b> </b></text>
+<text top="426" left="95" width="5" height="22" font="6"><b> </b></text>
+<text top="457" left="149" width="351" height="20" font="7">This is to certify that the project work entitled “</text>
+<text top="457" left="499" width="311" height="20" font="1"><b>Social Media Sentiment &amp; Brand Safety</b></text>
+<text top="457" left="811" width="43" height="20" font="7">” is a </text>
+<text top="498" left="107" width="193" height="20" font="3">bonafide  work  done  by </text>
+<text top="498" left="308" width="325" height="20" font="1"><b>Dhanusri  S  [23UCCO12],  Ananya  MV</b></text>
+<text top="498" left="632" width="5" height="20" font="3"> </text>
+<text top="498" left="644" width="205" height="20" font="1"><b>[23UCC006],  Priyanka  S</b></text>
+<text top="498" left="850" width="5" height="20" font="3"> </text>
+<text top="539" left="107" width="100" height="20" font="1"><b>[23UCC034] </b></text>
+<text top="539" left="209" width="644" height="20" font="3">in partial fulfillment of the requirement, for the award of B.Tech Degree in Computer </text>
+<text top="580" left="107" width="661" height="20" font="3">Science and Engineering by Pondicherry University during the academic year 2025 - 2026. </text>
+<text top="630" left="95" width="5" height="24" font="8"> </text>
+<text top="665" left="95" width="5" height="24" font="8"> </text>
+<text top="699" left="118" width="251" height="22" font="6"><b>PROJECT COORDINATOR </b></text>
+<text top="699" left="550" width="283" height="22" font="6"><b>HEAD OF THE DEPARTMENT </b></text>
+<text top="730" left="478" width="5" height="22" font="6"><b> </b></text>
+<text top="761" left="95" width="6" height="27" font="9"><b> </b></text>
+<text top="799" left="108" width="499" height="20" font="1"><b>Submitted for the End Semester Practical Examination held on   </b></text>
+<text top="799" left="719" width="5" height="20" font="1"><b> </b></text>
+<text top="828" left="95" width="4" height="17" font="10"><b> </b></text>
+<text top="855" left="95" width="4" height="17" font="10"><b> </b></text>
+<text top="881" left="95" width="4" height="17" font="10"><b> </b></text>
+<text top="907" left="95" width="4" height="17" font="10"><b> </b></text>
+<text top="933" left="95" width="4" height="17" font="10"><b> </b></text>
+<text top="959" left="95" width="4" height="18" font="11"><b> </b></text>
+<text top="987" left="141" width="204" height="20" font="1"><b>INTERNAL EXAMINER </b></text>
+<text top="987" left="573" width="204" height="20" font="1"><b>EXTERNAL EXAMINER</b></text>
+</page>
+<page number="3" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="111" left="227" width="439" height="163" src="--3_1.jpg"/>
+<text top="82" left="81" width="5" height="20" font="3"> </text>
+<text top="259" left="666" width="5" height="20" font="3"> </text>
+<text top="285" left="81" width="5" height="20" font="3"> </text>
+<text top="314" left="358" width="176" height="20" font="1"><b>Mini Project Scenarios</b></text>
+<text top="314" left="535" width="5" height="20" font="3"> </text>
+<text top="344" left="81" width="5" height="20" font="3"> </text>
+<text top="374" left="255" width="70" height="20" font="1"><b>Use case:</b></text>
+<text top="374" left="326" width="5" height="20" font="3"> </text>
+<text top="374" left="330" width="317" height="20" font="1"><b>Social Media Sentiment &amp; Brand Safety  </b></text>
+<text top="403" left="81" width="5" height="20" font="3"> </text>
+<text top="434" left="194" width="135" height="20" font="1"><b>Task / Question 1</b></text>
+<text top="434" left="329" width="5" height="20" font="3"> </text>
+<text top="434" left="555" width="135" height="20" font="1"><b>Task / Question 2</b></text>
+<text top="434" left="689" width="5" height="20" font="3"> </text>
+<text top="464" left="89" width="348" height="20" font="3">Integrate an EC2 instance with a Twitter/X API </text>
+<text top="485" left="89" width="62" height="20" font="3">listener. </text>
+<text top="464" left="450" width="349" height="20" font="3">Deploy  a  Python  Lambda  function  to  process </text>
+<text top="485" left="450" width="127" height="20" font="3">incoming tweets. </text>
+<text top="564" left="89" width="348" height="20" font="3">Create  an  integrated  data  lake  for  storing </text>
+<text top="584" left="89" width="172" height="20" font="3">mentions and hashtags, </text>
+<text top="564" left="450" width="349" height="20" font="3">Format text data by removing emojis and special </text>
+<text top="584" left="450" width="82" height="20" font="3">characters, </text>
+<text top="639" left="89" width="348" height="20" font="3">Deploy  a  sentiment  analysis  model  to  flag </text>
+<text top="660" left="89" width="227" height="20" font="3">&#34;toxic&#34; or &#34;hateful&#34; comments. </text>
+<text top="639" left="450" width="349" height="20" font="3">Present  a  visual  dashboard  of  brand  &#34;Mood&#34; </text>
+<text top="660" left="450" width="174" height="20" font="3">(Positive vs. Negative). </text>
+<text top="740" left="89" width="348" height="20" font="3">Conduct a security audit to ensure API keys are </text>
+<text top="760" left="89" width="107" height="20" font="3">not hardcoded </text>
+<text top="740" left="450" width="349" height="20" font="3">Implement an audit system to log who accessed </text>
+<text top="760" left="450" width="131" height="20" font="3">the raw user data. </text>
+<text top="815" left="89" width="76" height="20" font="1"><b>Use Case:</b></text>
+<text top="815" left="166" width="633" height="20" font="3"> A brand protection tool that automatically hides offensive comments on a company's </text>
+<text top="836" left="89" width="133" height="20" font="3">social media page </text>
+</page>
+<page number="4" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="12" size="18" family="BCDIEE+TimesNewRomanPS" color="#000000"/>
+<text top="82" left="333" width="232" height="23" font="0"><b>TABLE OF CONTENTS </b></text>
+<text top="115" left="81" width="5" height="20" font="3"> </text>
+<text top="150" left="96" width="41" height="20" font="1"><b>S. No</b></text>
+<text top="150" left="137" width="5" height="20" font="3"> </text>
+<text top="150" left="360" width="130" height="20" font="1"><b>PARTICULARS</b></text>
+<text top="150" left="490" width="5" height="20" font="3"> </text>
+<text top="150" left="708" width="82" height="20" font="1"><b>PAGE NO</b></text>
+<text top="150" left="790" width="5" height="20" font="3"> </text>
+<text top="198" left="112" width="14" height="20" font="3">1 </text>
+<text top="198" left="159" width="93" height="20" font="3">Introduction </text>
+<text top="198" left="703" width="5" height="20" font="3"> </text>
+<text top="244" left="112" width="14" height="20" font="3">2 </text>
+<text top="244" left="159" width="142" height="20" font="3">Problem Statement </text>
+<text top="244" left="703" width="5" height="20" font="3"> </text>
+<text top="290" left="112" width="14" height="20" font="3">3 </text>
+<text top="290" left="159" width="82" height="20" font="3">Objectives </text>
+<text top="290" left="703" width="5" height="20" font="3"> </text>
+<text top="336" left="112" width="14" height="20" font="3">4 </text>
+<text top="336" left="159" width="152" height="20" font="3">System Architecture </text>
+<text top="336" left="703" width="5" height="20" font="3"> </text>
+<text top="382" left="112" width="9" height="20" font="1"><b>5</b></text>
+<text top="382" left="121" width="5" height="20" font="3"> </text>
+<text top="382" left="159" width="85" height="20" font="1"><b>MODULE </b></text>
+<text top="382" left="245" width="9" height="20" font="12"><b>–</b></text>
+<text top="382" left="254" width="389" height="20" font="1"><b> 1  &lt;AWS ACADEMY CLOUD FOUNDATIONS&gt;</b></text>
+<text top="382" left="643" width="5" height="20" font="3"> </text>
+<text top="382" left="703" width="5" height="20" font="3"> </text>
+<text top="428" left="106" width="27" height="20" font="3">5.1 </text>
+<text top="428" left="159" width="77" height="20" font="3">Procedure </text>
+<text top="428" left="703" width="5" height="20" font="3"> </text>
+<text top="474" left="106" width="27" height="20" font="3">5.2 </text>
+<text top="474" left="159" width="176" height="20" font="3">Screenshots for Module </text>
+<text top="474" left="335" width="9" height="20" font="7">–</text>
+<text top="474" left="344" width="18" height="20" font="3"> 1 </text>
+<text top="474" left="703" width="5" height="20" font="3"> </text>
+<text top="520" left="106" width="27" height="20" font="3">5.3 </text>
+<text top="520" left="159" width="155" height="20" font="3">Activity Diagram - 1 </text>
+<text top="520" left="703" width="5" height="20" font="3"> </text>
+<text top="566" left="106" width="27" height="20" font="3">5.4 </text>
+<text top="566" left="159" width="130" height="20" font="3">Result of Module </text>
+<text top="566" left="290" width="9" height="20" font="7">–</text>
+<text top="566" left="299" width="18" height="20" font="3"> 1 </text>
+<text top="566" left="703" width="5" height="20" font="3"> </text>
+<text top="612" left="112" width="9" height="20" font="1"><b>6</b></text>
+<text top="612" left="121" width="5" height="20" font="3"> </text>
+<text top="612" left="159" width="85" height="20" font="1"><b>MODULE </b></text>
+<text top="612" left="245" width="9" height="20" font="12"><b>–</b></text>
+<text top="612" left="254" width="373" height="20" font="1"><b> 2  &lt;AWS ACADEMY DATA ENGINEERING&gt;</b></text>
+<text top="612" left="626" width="5" height="20" font="3"> </text>
+<text top="612" left="703" width="5" height="20" font="3"> </text>
+<text top="658" left="106" width="27" height="20" font="3">6.1 </text>
+<text top="658" left="159" width="77" height="20" font="3">Procedure </text>
+<text top="658" left="703" width="5" height="20" font="3"> </text>
+<text top="704" left="106" width="27" height="20" font="3">6.2 </text>
+<text top="704" left="159" width="176" height="20" font="3">Screenshots for Module </text>
+<text top="704" left="335" width="9" height="20" font="7">–</text>
+<text top="704" left="344" width="18" height="20" font="3"> 2 </text>
+<text top="704" left="703" width="5" height="20" font="3"> </text>
+<text top="751" left="106" width="27" height="20" font="3">6.3 </text>
+<text top="751" left="159" width="155" height="20" font="3">Activity Diagram - 2 </text>
+<text top="751" left="703" width="5" height="20" font="3"> </text>
+<text top="797" left="106" width="27" height="20" font="3">6.4 </text>
+<text top="797" left="159" width="130" height="20" font="3">Result of Module </text>
+<text top="797" left="290" width="9" height="20" font="7">–</text>
+<text top="797" left="299" width="18" height="20" font="3"> 2 </text>
+<text top="797" left="703" width="5" height="20" font="3"> </text>
+<text top="842" left="112" width="9" height="20" font="1"><b>7</b></text>
+<text top="842" left="121" width="5" height="20" font="3"> </text>
+<text top="842" left="159" width="85" height="20" font="1"><b>MODULE </b></text>
+<text top="842" left="245" width="9" height="20" font="12"><b>–</b></text>
+<text top="842" left="254" width="378" height="20" font="1"><b> 3  &lt;AWS ACADEMY MACHINE LEARNING&gt;</b></text>
+<text top="842" left="631" width="5" height="20" font="3"> </text>
+<text top="842" left="703" width="5" height="20" font="3"> </text>
+<text top="889" left="106" width="27" height="20" font="3">7.1 </text>
+<text top="889" left="159" width="77" height="20" font="3">Procedure </text>
+<text top="889" left="703" width="5" height="20" font="3"> </text>
+<text top="935" left="106" width="27" height="20" font="3">7.2 </text>
+<text top="935" left="159" width="176" height="20" font="3">Screenshots for Module </text>
+<text top="935" left="335" width="9" height="20" font="7">–</text>
+<text top="935" left="344" width="18" height="20" font="3"> 3 </text>
+<text top="935" left="703" width="5" height="20" font="3"> </text>
+<text top="981" left="106" width="27" height="20" font="3">7.3 </text>
+<text top="981" left="159" width="131" height="20" font="3">Activity Diagram </text>
+<text top="981" left="290" width="9" height="20" font="7">–</text>
+<text top="981" left="299" width="18" height="20" font="3"> 3 </text>
+<text top="981" left="703" width="5" height="20" font="3"> </text>
+<text top="1027" left="106" width="27" height="20" font="3">7.4 </text>
+<text top="1027" left="159" width="130" height="20" font="3">Result of Module </text>
+<text top="1027" left="290" width="9" height="20" font="7">–</text>
+<text top="1027" left="299" width="18" height="20" font="3"> 3 </text>
+<text top="1027" left="703" width="5" height="20" font="3"> </text>
+<text top="1088" left="112" width="14" height="20" font="1"><b>8 </b></text>
+<text top="1073" left="159" width="85" height="20" font="1"><b>MODULE </b></text>
+<text top="1073" left="245" width="9" height="20" font="12"><b>–</b></text>
+<text top="1073" left="254" width="344" height="20" font="1"><b> 4  &lt;AWS ACADEMY CLOUD SECURITY </b></text>
+<text top="1104" left="159" width="148" height="20" font="1"><b>FOUNDATIONS&gt; </b></text>
+<text top="1088" left="703" width="5" height="20" font="3"> </text>
+</page>
+<page number="5" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="87" left="96" width="41" height="20" font="1"><b>S. No</b></text>
+<text top="87" left="137" width="5" height="20" font="3"> </text>
+<text top="87" left="360" width="130" height="20" font="1"><b>PARTICULARS</b></text>
+<text top="87" left="490" width="5" height="20" font="3"> </text>
+<text top="87" left="708" width="82" height="20" font="1"><b>PAGE NO</b></text>
+<text top="87" left="790" width="5" height="20" font="3"> </text>
+<text top="135" left="106" width="27" height="20" font="3">8.1 </text>
+<text top="135" left="159" width="77" height="20" font="3">Procedure </text>
+<text top="135" left="703" width="5" height="20" font="3"> </text>
+<text top="181" left="106" width="27" height="20" font="3">8.2 </text>
+<text top="181" left="159" width="176" height="20" font="3">Screenshots for Module </text>
+<text top="181" left="335" width="9" height="20" font="7">–</text>
+<text top="181" left="344" width="18" height="20" font="3"> 4 </text>
+<text top="181" left="703" width="5" height="20" font="3"> </text>
+<text top="227" left="106" width="27" height="20" font="3">8.3 </text>
+<text top="227" left="159" width="131" height="20" font="3">Activity Diagram </text>
+<text top="227" left="290" width="9" height="20" font="7">–</text>
+<text top="227" left="299" width="18" height="20" font="3"> 4 </text>
+<text top="227" left="703" width="5" height="20" font="3"> </text>
+<text top="273" left="106" width="27" height="20" font="3">8.4 </text>
+<text top="273" left="159" width="130" height="20" font="3">Result of Module </text>
+<text top="273" left="290" width="9" height="20" font="7">–</text>
+<text top="273" left="299" width="18" height="20" font="3"> 4 </text>
+<text top="273" left="703" width="5" height="20" font="3"> </text>
+<text top="319" left="112" width="14" height="20" font="3">9 </text>
+<text top="319" left="159" width="87" height="20" font="3">Conclusion </text>
+<text top="319" left="703" width="5" height="20" font="3"> </text>
+</page>
+<page number="6" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="13" size="23" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+<text top="82" left="351" width="23" height="25" font="13"><b>1. </b></text>
+<text top="83" left="374" width="168" height="23" font="0"><b>INTRODUCTION</b></text>
+<text top="86" left="542" width="5" height="20" font="3"> </text>
+<text top="117" left="81" width="5" height="20" font="3"> </text>
+<text top="146" left="81" width="214" height="20" font="1"><b>1.1 Overview of the Project </b></text>
+<text top="176" left="135" width="682" height="20" font="3">The  Social  Media  Sentiment  and  Brand  Safety  System  is  an  AI-powered  cloud-based </text>
+<text top="207" left="81" width="735" height="20" font="3">application developed to help organizations monitor, analyze, and protect their brand reputation on </text>
+<text top="238" left="81" width="736" height="20" font="3">social media platforms in real time. The system leverages Amazon Web Services (AWS), machine </text>
+<text top="269" left="81" width="735" height="20" font="3">learning techniques, and modern data processing pipelines to provide a scalable, automated, and secure </text>
+<text top="300" left="81" width="453" height="20" font="3">solution for handling large volumes of user-generated content. </text>
+<text top="340" left="81" width="735" height="20" font="3">The system integrates with the Twitter/X API to continuously collect tweets and mentions. Incoming </text>
+<text top="371" left="81" width="735" height="20" font="3">data is preprocessed by removing noise such as emojis, special characters, and irrelevant text, ensuring </text>
+<text top="402" left="81" width="735" height="20" font="3">clean and structured data for analysis. A machine learning-based sentiment analysis model is used to </text>
+<text top="433" left="81" width="735" height="20" font="3">classify content into Positive, Negative, or Neutral categories, while also detecting toxic or hateful </text>
+<text top="464" left="81" width="735" height="20" font="3">comments. Based on this analysis, harmful content can be flagged or automatically hidden to protect </text>
+<text top="496" left="81" width="98" height="20" font="3">brand image. </text>
+<text top="536" left="81" width="735" height="20" font="7">In today’s digital era, manual monitoring of social media content is inefficient and lacks accuracy. </text>
+<text top="567" left="81" width="731" height="20" font="3">This project addresses these challenges by introducing an intelligent system capable of analyzing large-</text>
+<text top="598" left="81" width="374" height="20" font="3">scale data streams and providing real-time insights. </text>
+<text top="638" left="81" width="735" height="20" font="3">The system is deployed on AWS using services such as EC2 for hosting, AWS Lambda for serverless </text>
+<text top="669" left="81" width="735" height="20" font="3">processing, and a data lake for storing mentions and hashtags. A visual dashboard presents the overall </text>
+<text top="700" left="81" width="523" height="20" font="3">brand sentiment trends, helping organizations make informed decisions. </text>
+<text top="740" left="81" width="735" height="20" font="3">Security is ensured through secure API key management, avoidance of hardcoded credentials, and an </text>
+<text top="771" left="81" width="735" height="20" font="3">audit logging mechanism to track access to sensitive data. Overall, this project delivers a scalable and </text>
+<text top="802" left="81" width="617" height="20" font="3">secure solution for detecting, analyzing, and managing harmful social media content. </text>
+<text top="842" left="81" width="5" height="20" font="3"> </text>
+<text top="882" left="81" width="226" height="20" font="1"><b>1.2 Background and Context </b></text>
+<text top="912" left="135" width="639" height="20" font="3">With the rapid expansion of social media platforms such as Twitter/X, organizations are </text>
+<text top="943" left="81" width="731" height="20" font="3">increasingly relying on these platforms to engage with customers and promote their brand. However, </text>
+<text top="974" left="81" width="689" height="20" font="3">this growth has also led to a surge in user-generated content, including negative, offensive, and </text>
+<text top="1005" left="81" width="615" height="20" font="7">harmful comments that can quickly impact a company’s reputation and public image.</text>
+<text top="1005" left="696" width="5" height="20" font="3"> </text>
+<text top="1045" left="81" width="674" height="20" font="3">Traditionally, monitoring and managing such content has been done manually, which is time-</text>
+<text top="1076" left="81" width="729" height="20" font="3">consuming, inconsistent, and impractical for handling large volumes of data in real time. As a result, </text>
+<text top="1107" left="81" width="687" height="20" font="3">organizations often struggle to respond promptly to harmful content, leading to potential brand </text>
+<text top="1138" left="81" width="254" height="20" font="3">damage and loss of customer trust. </text>
+</page>
+<page number="7" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="82" left="81" width="732" height="20" font="3">In this context, there is a growing need for an intelligent and automated system that can continuously </text>
+<text top="113" left="81" width="701" height="20" font="3">monitor social media activity, analyze user sentiment, and identify toxic or inappropriate content </text>
+<text top="144" left="81" width="727" height="20" font="3">efficiently. Advances in machine learning, natural language processing (NLP), and cloud computing </text>
+<text top="175" left="81" width="678" height="20" font="3">have made it possible to build scalable solutions that can process large-scale data streams and </text>
+<text top="206" left="81" width="217" height="20" font="3">generate meaningful insights. </text>
+<text top="246" left="81" width="732" height="20" font="3">Additionally, the increasing importance of digital branding and online customer perception has made </text>
+<text top="277" left="81" width="724" height="20" font="3">it essential for organizations to adopt proactive strategies rather than reactive approaches. Real-time </text>
+<text top="308" left="81" width="730" height="20" font="3">sentiment tracking and automated moderation not only help in minimizing reputational risks but also </text>
+<text top="339" left="81" width="700" height="20" font="3">enable businesses to better understand customer feedback and improve their products or services </text>
+<text top="370" left="81" width="94" height="20" font="3">accordingly. </text>
+<text top="410" left="81" width="713" height="20" font="3">This project is developed to address these challenges by leveraging AWS cloud services, real-time </text>
+<text top="441" left="81" width="695" height="20" font="3">data processing, and sentiment analysis techniques to create a robust brand protection system. It </text>
+<text top="472" left="81" width="689" height="20" font="3">provides organizations with the ability to proactively detect harmful content, understand public </text>
+<text top="503" left="81" width="501" height="20" font="3">sentiment, and take timely action to maintain a positive brand image. </text>
+<text top="543" left="81" width="5" height="20" font="3"> </text>
+<text top="583" left="81" width="116" height="20" font="1"><b>1.3 Motivation </b></text>
+<text top="613" left="135" width="681" height="20" font="3">The primary motivation behind this project is the increasing difficulty organizations face in </text>
+<text top="644" left="81" width="731" height="20" font="3">managing  their  brand  reputation  on  social  media  platforms  due  to  the  massive  volume  of  user-</text>
+<text top="675" left="81" width="736" height="20" font="3">generated content. Harmful, toxic, or offensive comments can spread rapidly and negatively influence </text>
+<text top="706" left="81" width="735" height="20" font="3">public perception, making it essential for companies to monitor and respond to such content in real </text>
+<text top="737" left="81" width="41" height="20" font="3">time. </text>
+<text top="778" left="81" width="736" height="20" font="3">Manual moderation methods are no longer effective, as they are time-consuming, inconsistent, and </text>
+<text top="808" left="81" width="735" height="20" font="3">unable to  scale with  the growing  data. This  creates a strong need  for an  automated and intelligent </text>
+<text top="840" left="81" width="735" height="20" font="3">system that can efficiently analyze social media content and detect harmful language without human </text>
+<text top="871" left="81" width="96" height="20" font="3">intervention. </text>
+<text top="911" left="81" width="735" height="20" font="3">Another key motivation is to leverage advancements in machine learning, natural language processing </text>
+<text top="942" left="81" width="735" height="20" font="3">(NLP), and cloud computing to build a scalable and efficient solution. By using these technologies, </text>
+<text top="973" left="81" width="735" height="20" font="3">organizations  can  gain  deeper  insights  into  customer  sentiment  and  take  proactive  measures  to </text>
+<text top="1004" left="81" width="240" height="20" font="3">maintain a positive brand image. </text>
+<text top="1044" left="81" width="735" height="20" font="3">Additionally, ensuring data security and accountability is a critical concern in modern applications. </text>
+<text top="1075" left="81" width="735" height="20" font="3">This project is motivated by the need to implement secure handling of API keys and sensitive data, </text>
+<text top="1106" left="81" width="558" height="20" font="3">along with audit mechanisms to track data access and maintain transparency. </text>
+</page>
+<page number="8" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="14" size="18" family="BCDJEE+SymbolMT" color="#000000"/>
+	<fontspec id="15" size="18" family="BCDKEE+ArialMT" color="#000000"/>
+<text top="82" left="81" width="735" height="20" font="3">Overall, the project is driven by the goal of creating a smart, automated, and secure system that helps </text>
+<text top="113" left="81" width="735" height="20" font="3">organizations  effectively  monitor  social  media,  detect  harmful  content,  and  protect  their  brand </text>
+<text top="144" left="81" width="338" height="20" font="3">reputation in a fast-paced digital environment. </text>
+<text top="184" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="213" left="81" width="185" height="20" font="1"><b>1.4 Scope of the Project </b></text>
+<text top="243" left="135" width="658" height="20" font="3">The scope of this project includes the end-to-end development of an intelligent system that </text>
+<text top="274" left="81" width="720" height="20" font="3">captures, processes, analyzes, and visualizes social media data to protect brand reputation. It covers </text>
+<text top="305" left="81" width="693" height="20" font="3">real-time data handling, machine learning-based analysis, cloud deployment, and secure system </text>
+<text top="336" left="81" width="279" height="20" font="3">operation. The key areas included are: </text>
+<text top="376" left="108" width="8" height="22" font="14">•</text>
+<text top="378" left="116" width="5" height="20" font="15"> </text>
+<text top="378" left="135" width="658" height="20" font="3">Real-Time Data Collection: Continuous extraction of tweets, mentions, and hashtags using </text>
+<text top="409" left="135" width="432" height="20" font="3">Twitter/X API for live monitoring of brand-related content. </text>
+<text top="448" left="108" width="8" height="22" font="14">•</text>
+<text top="450" left="116" width="5" height="20" font="15"> </text>
+<text top="450" left="135" width="654" height="20" font="3">Text Processing and Cleaning: Removal of emojis, special characters, and unwanted noise </text>
+<text top="481" left="135" width="616" height="20" font="3">from raw text data, along with preparation of structured input for analysis using NLP </text>
+<text top="512" left="135" width="86" height="20" font="3">techniques. </text>
+<text top="552" left="108" width="8" height="22" font="14">•</text>
+<text top="553" left="116" width="5" height="20" font="15"> </text>
+<text top="554" left="135" width="674" height="20" font="3">Sentiment &amp; Toxicity Detection: Development and deployment of models to classify content </text>
+<text top="585" left="135" width="621" height="20" font="3">into positive, negative, and neutral sentiments, along with identification of harmful or </text>
+<text top="616" left="135" width="145" height="20" font="3">offensive language. </text>
+<text top="655" left="108" width="8" height="22" font="14">•</text>
+<text top="657" left="116" width="5" height="20" font="15"> </text>
+<text top="657" left="135" width="671" height="20" font="3">Cloud-Based Deployment: Hosting of the system on AWS infrastructure using services such </text>
+<text top="688" left="135" width="563" height="20" font="3">as EC2 and Lambda to ensure scalability, reliability, and efficient processing. </text>
+<text top="728" left="108" width="8" height="22" font="14">•</text>
+<text top="729" left="116" width="5" height="20" font="15"> </text>
+<text top="730" left="135" width="638" height="20" font="3">Data Management: Storage of collected and processed data in a centralized and scalable </text>
+<text top="761" left="135" width="502" height="20" font="3">repository to support large-volume data handling and future analysis. </text>
+<text top="800" left="108" width="8" height="22" font="14">•</text>
+<text top="802" left="116" width="5" height="20" font="15"> </text>
+<text top="802" left="135" width="674" height="20" font="3">Visualization and Insights: Creation of an interactive dashboard to represent brand mood and </text>
+<text top="833" left="135" width="565" height="20" font="3">sentiment trends, enabling organizations to understand public opinion clearly. </text>
+<text top="872" left="108" width="8" height="22" font="14">•</text>
+<text top="874" left="116" width="5" height="20" font="15"> </text>
+<text top="874" left="135" width="628" height="20" font="3">Automated Moderation: Capability to flag or hide inappropriate content automatically, </text>
+<text top="905" left="135" width="388" height="20" font="3">reducing manual effort and improving response time. </text>
+<text top="945" left="108" width="8" height="22" font="14">•</text>
+<text top="946" left="116" width="5" height="20" font="15"> </text>
+<text top="947" left="135" width="664" height="20" font="3">Security and Access Control: Implementation of secure practices such as protected API key </text>
+<text top="978" left="135" width="648" height="20" font="3">usage, role-based access control, and monitoring mechanisms to safeguard sensitive data. </text>
+<text top="1017" left="108" width="8" height="22" font="14">•</text>
+<text top="1019" left="116" width="5" height="20" font="15"> </text>
+<text top="1019" left="135" width="669" height="20" font="3">Activity Tracking: Maintenance of logs to record data access and system activities, ensuring </text>
+<text top="1050" left="135" width="238" height="20" font="3">accountability and transparency. </text>
+<text top="1090" left="135" width="5" height="20" font="3"> </text>
+<text top="1130" left="135" width="5" height="20" font="3"> </text>
+</page>
+<page number="9" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="16" size="17" family="BCDEEE+TimesNewRomanPS" color="#000000"/>
+	<fontspec id="17" size="17" family="BCDGEE+TimesNewRomanPSMT" color="#000000"/>
+<text top="82" left="81" width="174" height="20" font="1"><b>1.5 Technologies Used </b></text>
+<text top="111" left="135" width="681" height="20" font="3">The project employs a modern technology stack spanning cloud services, machine learning, </text>
+<text top="142" left="81" width="599" height="20" font="3">and web development. The following table summarizes the key technologies used: </text>
+<text top="183" left="81" width="5" height="20" font="3"> </text>
+<text top="213" left="198" width="65" height="18" font="16"><b>Category</b></text>
+<text top="212" left="263" width="5" height="20" font="3"> </text>
+<text top="213" left="406" width="82" height="18" font="16"><b>Technology</b></text>
+<text top="212" left="487" width="5" height="20" font="3"> </text>
+<text top="213" left="634" width="58" height="18" font="16"><b>Purpose</b></text>
+<text top="212" left="691" width="5" height="20" font="3"> </text>
+<text top="242" left="131" width="102" height="18" font="17">Cloud Platform</text>
+<text top="240" left="233" width="5" height="20" font="3"> </text>
+<text top="242" left="347" width="60" height="18" font="17">Amazon </text>
+<text top="242" left="431" width="35" height="18" font="17">Web </text>
+<text top="242" left="491" width="60" height="18" font="17">Services </text>
+<text top="261" left="347" width="48" height="18" font="17">(AWS)</text>
+<text top="259" left="394" width="5" height="20" font="3"> </text>
+<text top="242" left="563" width="204" height="18" font="17">Infrastructure  hosting  and </text>
+<text top="261" left="563" width="110" height="18" font="17">scalable services</text>
+<text top="259" left="673" width="5" height="20" font="3"> </text>
+<text top="289" left="131" width="61" height="18" font="17">Compute</text>
+<text top="288" left="191" width="5" height="20" font="3"> </text>
+<text top="289" left="347" width="195" height="18" font="17">EC2 t3.micro (Ubuntu 24.04)</text>
+<text top="288" left="541" width="5" height="20" font="3"> </text>
+<text top="289" left="563" width="204" height="18" font="17">Hosting backend services and </text>
+<text top="308" left="563" width="71" height="18" font="17">processing</text>
+<text top="307" left="633" width="5" height="20" font="3"> </text>
+<text top="337" left="131" width="78" height="20" font="3">Serverless </text>
+<text top="337" left="347" width="95" height="18" font="17">AWS Lambda</text>
+<text top="336" left="441" width="5" height="20" font="3"> </text>
+<text top="337" left="563" width="204" height="18" font="17">Real-time  tweet  processing </text>
+<text top="356" left="563" width="102" height="18" font="17">and automation</text>
+<text top="355" left="665" width="5" height="20" font="3"> </text>
+<text top="385" left="131" width="132" height="20" font="3">API Management </text>
+<text top="385" left="347" width="89" height="18" font="17">API Gateway</text>
+<text top="384" left="436" width="5" height="20" font="3"> </text>
+<text top="385" left="563" width="71" height="18" font="17">Managing </text>
+<text top="385" left="663" width="44" height="18" font="17">REST </text>
+<text top="385" left="736" width="31" height="18" font="17">API </text>
+<text top="404" left="563" width="64" height="18" font="17">endpoints</text>
+<text top="403" left="627" width="5" height="20" font="3"> </text>
+<text top="433" left="131" width="81" height="18" font="17">Data Source</text>
+<text top="431" left="212" width="5" height="20" font="3"> </text>
+<text top="433" left="347" width="96" height="18" font="17">Twitter/X API</text>
+<text top="431" left="442" width="5" height="20" font="3"> </text>
+<text top="432" left="563" width="204" height="18" font="17">Collecting  real-time  tweets </text>
+<text top="452" left="563" width="88" height="18" font="17">and mentions</text>
+<text top="450" left="651" width="5" height="20" font="3"> </text>
+<text top="480" left="131" width="86" height="18" font="17">Data Storage</text>
+<text top="479" left="216" width="5" height="20" font="3"> </text>
+<text top="480" left="347" width="139" height="18" font="17">AWS S3 / Data Lake</text>
+<text top="479" left="486" width="5" height="20" font="3"> </text>
+<text top="480" left="563" width="204" height="18" font="17">Storing  raw  and  processed </text>
+<text top="499" left="563" width="115" height="18" font="17">social media data</text>
+<text top="498" left="677" width="5" height="20" font="3"> </text>
+<text top="528" left="131" width="61" height="18" font="17">Database</text>
+<text top="527" left="191" width="5" height="20" font="3"> </text>
+<text top="528" left="347" width="149" height="18" font="17">DynamoDB (optional)</text>
+<text top="527" left="495" width="5" height="20" font="3"> </text>
+<text top="528" left="563" width="204" height="18" font="17">Storing  structured  metadata </text>
+<text top="547" left="563" width="104" height="18" font="17">(hashtags, logs)</text>
+<text top="546" left="666" width="5" height="20" font="3"> </text>
+<text top="576" left="131" width="126" height="18" font="17">Machine Learning </text>
+<text top="576" left="347" width="179" height="18" font="17">Scikit-learn / NLP Models </text>
+<text top="576" left="563" width="71" height="18" font="17">Sentiment </text>
+<text top="576" left="658" width="57" height="18" font="17">analysis </text>
+<text top="576" left="739" width="28" height="18" font="17">and </text>
+<text top="595" left="563" width="119" height="18" font="17">toxicity detection </text>
+<text top="623" left="131" width="111" height="18" font="17">Data Processing </text>
+<text top="623" left="347" width="110" height="18" font="17">Pandas, NumPy </text>
+<text top="623" left="563" width="35" height="18" font="17">Data </text>
+<text top="623" left="638" width="60" height="18" font="17">cleaning </text>
+<text top="623" left="739" width="28" height="18" font="17">and </text>
+<text top="642" left="563" width="96" height="18" font="17">preprocessing </text>
+<text top="671" left="131" width="106" height="18" font="17">Text Processing</text>
+<text top="670" left="236" width="5" height="20" font="3"> </text>
+<text top="671" left="347" width="99" height="18" font="17">NLTK / Regex</text>
+<text top="670" left="446" width="5" height="20" font="3"> </text>
+<text top="671" left="563" width="204" height="18" font="17">Removing emojis and special </text>
+<text top="690" left="563" width="71" height="18" font="17">characters </text>
+<text top="719" left="131" width="138" height="18" font="17">Backend Framework</text>
+<text top="718" left="268" width="5" height="20" font="3"> </text>
+<text top="719" left="347" width="36" height="18" font="17">Flask</text>
+<text top="718" left="382" width="5" height="20" font="3"> </text>
+<text top="719" left="563" width="204" height="18" font="17">Building application logic and </text>
+<text top="738" left="563" width="33" height="18" font="17">APIs</text>
+<text top="736" left="596" width="5" height="20" font="3"> </text>
+<text top="766" left="131" width="92" height="18" font="17">Visualization </text>
+<text top="766" left="347" width="162" height="18" font="17">Chart.js / Dashboard UI </text>
+<text top="766" left="563" width="204" height="18" font="17">Displaying  sentiment  trends </text>
+<text top="785" left="563" width="151" height="18" font="17">(Positive vs Negative) </text>
+<text top="814" left="131" width="55" height="18" font="17">Security</text>
+<text top="813" left="186" width="5" height="20" font="3"> </text>
+<text top="814" left="347" width="135" height="18" font="17">IAM, KMS, HTTPS</text>
+<text top="813" left="481" width="5" height="20" font="3"> </text>
+<text top="814" left="563" width="204" height="18" font="17">Access  control  and  data </text>
+<text top="833" left="563" width="67" height="18" font="17">protection</text>
+<text top="832" left="630" width="5" height="20" font="3"> </text>
+<text top="862" left="131" width="75" height="18" font="17">Monitoring</text>
+<text top="860" left="206" width="5" height="20" font="3"> </text>
+<text top="862" left="347" width="153" height="18" font="17">CloudWatch (optional)</text>
+<text top="860" left="499" width="5" height="20" font="3"> </text>
+<text top="862" left="563" width="60" height="18" font="17">Logging </text>
+<text top="862" left="656" width="28" height="18" font="17">and </text>
+<text top="862" left="717" width="50" height="18" font="17">system </text>
+<text top="881" left="563" width="73" height="18" font="17">monitoring</text>
+<text top="880" left="636" width="5" height="20" font="3"> </text>
+<text top="909" left="131" width="82" height="18" font="17">Deployment</text>
+<text top="908" left="212" width="5" height="20" font="3"> </text>
+<text top="909" left="347" width="108" height="18" font="17">Gunicorn 25.1.0</text>
+<text top="908" left="454" width="5" height="20" font="3"> </text>
+<text top="909" left="563" width="199" height="18" font="17">Production server for backend</text>
+<text top="908" left="762" width="5" height="20" font="3"> </text>
+</page>
+<page number="10" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="82" left="317" width="264" height="23" font="0"><b>2.PROBLEM STATEMENT </b></text>
+<text top="115" left="447" width="6" height="25" font="13"><b> </b></text>
+<text top="150" left="135" width="681" height="20" font="3">The rapid growth of social media platforms such as Twitter/X has made it increasingly difficult </text>
+<text top="181" left="81" width="735" height="20" font="3">for organizations to effectively monitor and manage their online brand reputation. Large volumes of </text>
+<text top="212" left="81" width="735" height="20" font="3">user-generated  content,  including  comments,  mentions,  and  hashtags,  are  continuously  generated, </text>
+<text top="243" left="81" width="378" height="20" font="3">making manual analysis impractical and inefficient. </text>
+<text top="283" left="81" width="735" height="20" font="3">Among this content, harmful elements such as toxic, offensive, misleading, or spam comments can </text>
+<text top="314" left="81" width="735" height="20" font="7">spread rapidly and significantly impact a company’s public image and customer trust. Negative trends </text>
+<text top="345" left="81" width="735" height="20" font="3">can escalate within minutes, and without timely intervention, they may lead to reputational damage </text>
+<text top="376" left="81" width="252" height="20" font="3">and loss of business opportunities. </text>
+<text top="416" left="81" width="735" height="20" font="3">Traditional moderation techniques rely heavily on manual review or basic keyword filtering, which </text>
+<text top="447" left="81" width="735" height="20" font="3">are not only time-consuming but also lack accuracy and scalability. These approaches fail to capture </text>
+<text top="478" left="81" width="735" height="20" font="3">the  context  and  intent  behind  user-generated  content,  resulting  in  ineffective  filtering  and  delayed </text>
+<text top="509" left="81" width="72" height="20" font="3">response. </text>
+<text top="549" left="81" width="735" height="20" font="3">Furthermore, organizations often lack a unified system that can both analyze sentiment and provide </text>
+<text top="580" left="81" width="735" height="20" font="3">actionable insights in real time. Without proper visualization tools, it becomes difficult to understand </text>
+<text top="612" left="81" width="515" height="20" font="3">overall brand perception, track trends, and make data-driven decisions. </text>
+<text top="651" left="81" width="735" height="20" font="3">Another critical challenge is ensuring the secure handling of sensitive data such as API keys and user </text>
+<text top="683" left="81" width="735" height="20" font="3">information.  Improper  management  can  lead  to  security  vulnerabilities,  data  breaches,  and </text>
+<text top="714" left="81" width="696" height="20" font="3">unauthorized access, making it essential to implement strong security and auditing mechanisms. </text>
+<text top="754" left="81" width="735" height="20" font="3">In addition, the dynamic and unstructured nature of social media data makes it challenging to process </text>
+<text top="785" left="81" width="735" height="20" font="3">and analyze effectively. Text data often contains slang, abbreviations, emojis, and mixed languages, </text>
+<text top="816" left="81" width="735" height="20" font="3">which  require  advanced  preprocessing  and  natural  language  understanding  techniques  for  accurate </text>
+<text top="847" left="81" width="106" height="20" font="3">interpretation. </text>
+<text top="887" left="81" width="735" height="20" font="3">Therefore, there is a need for an intelligent and automated system that can continuously collect social </text>
+<text top="918" left="81" width="735" height="20" font="3">media data, preprocess it, and analyze user sentiment in real time. The system should be capable of </text>
+<text top="949" left="81" width="735" height="20" font="3">identifying toxic or hateful content, classifying sentiment accurately, and enabling appropriate actions </text>
+<text top="980" left="81" width="336" height="20" font="3">such as flagging or hiding harmful comments. </text>
+<text top="1020" left="81" width="735" height="20" font="3">The  proposed  solution  aims  to  address  these  challenges  by  leveraging  machine  learning,  natural </text>
+<text top="1051" left="81" width="735" height="20" font="3">language processing, and cloud computing technologies. It provides a scalable, secure, and efficient </text>
+<text top="1082" left="81" width="736" height="20" font="3">platform that helps organizations proactively monitor social media, protect their brand reputation, and </text>
+<text top="1113" left="81" width="230" height="20" font="3">enhance customer engagement. </text>
+<text top="1154" left="81" width="6" height="25" font="13"><b> </b></text>
+</page>
+<page number="11" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="18" size="21" family="BCDGEE+TimesNewRomanPSMT" color="#000000"/>
+<text top="82" left="369" width="159" height="23" font="0"><b>3. OBJECTIVES </b></text>
+<text top="115" left="447" width="5" height="23" font="18"> </text>
+<text top="148" left="81" width="735" height="20" font="3">The main objective of this project is to design and develop an intelligent and automated system that </text>
+<text top="179" left="81" width="735" height="20" font="7">can monitor, analyze, and manage social media content in real time to protect an organization’s brand </text>
+<text top="210" left="81" width="362" height="20" font="3">reputation. The specific objectives are as follows: </text>
+<text top="250" left="108" width="8" height="22" font="14">•</text>
+<text top="251" left="116" width="5" height="20" font="15"> </text>
+<text top="252" left="135" width="681" height="20" font="3">To  collect  real-time  data  such  as  tweets,  mentions,  and  hashtags  using  Twitter/X  API </text>
+<text top="282" left="135" width="681" height="20" font="3">integration, enabling continuous monitoring of brand-related discussions across social media </text>
+<text top="314" left="135" width="78" height="20" font="3">platforms. </text>
+<text top="353" left="108" width="8" height="22" font="14">•</text>
+<text top="355" left="116" width="5" height="20" font="15"> </text>
+<text top="355" left="135" width="681" height="20" font="3">To preprocess and clean social media text by removing emojis, special characters, stop words, </text>
+<text top="386" left="135" width="681" height="20" font="3">and  noise,  ensuring  that  the  data  is  structured  and  suitable  for  accurate  machine  learning </text>
+<text top="417" left="135" width="67" height="20" font="3">analysis. </text>
+<text top="456" left="108" width="8" height="22" font="14">•</text>
+<text top="458" left="116" width="5" height="20" font="15"> </text>
+<text top="459" left="135" width="677" height="20" font="3">To develop and deploy a machine learning model for sentiment analysis, which classifies user-</text>
+<text top="489" left="135" width="681" height="20" font="3">generated  content  into  Positive,  Negative,  and  Neutral  categories  based  on  contextual </text>
+<text top="520" left="135" width="111" height="20" font="3">understanding. </text>
+<text top="560" left="108" width="8" height="22" font="14">•</text>
+<text top="562" left="116" width="5" height="20" font="15"> </text>
+<text top="562" left="135" width="681" height="20" font="3">To  identify  and  detect  toxic,  abusive,  or  hateful  content  using  advanced  natural  language </text>
+<text top="593" left="135" width="615" height="20" font="3">processing techniques, helping organizations recognize harmful interactions quickly. </text>
+<text top="632" left="108" width="8" height="22" font="14">•</text>
+<text top="634" left="116" width="5" height="20" font="15"> </text>
+<text top="634" left="135" width="681" height="20" font="3">To automatically flag, filter, or hide offensive comments, thereby reducing manual moderation </text>
+<text top="665" left="135" width="409" height="20" font="3">efforts and improving response time to potential threats. </text>
+<text top="705" left="108" width="8" height="22" font="14">•</text>
+<text top="707" left="116" width="5" height="20" font="15"> </text>
+<text top="707" left="135" width="677" height="20" font="3">To store and manage large volumes of social media data efficiently using a scalable cloud-</text>
+<text top="738" left="135" width="560" height="20" font="3">based storage system, ensuring reliability and easy access for future analysis. </text>
+<text top="777" left="108" width="8" height="22" font="14">•</text>
+<text top="779" left="116" width="5" height="20" font="15"> </text>
+<text top="779" left="135" width="681" height="20" font="3">To  design  and  implement  a  visual  dashboard  that  presents  real-time  insights  into  brand </text>
+<text top="810" left="135" width="596" height="20" font="3">sentiment, trends, and patterns, enabling better decision-making for organizations. </text>
+<text top="849" left="108" width="8" height="22" font="14">•</text>
+<text top="851" left="116" width="5" height="20" font="15"> </text>
+<text top="851" left="135" width="681" height="20" font="3">To ensure secure handling of API keys and sensitive information by avoiding hardcoding, using </text>
+<text top="882" left="135" width="682" height="20" font="3">environment variables, and implementing proper authentication and authorization mechanisms. </text>
+<text top="922" left="108" width="8" height="22" font="14">•</text>
+<text top="924" left="116" width="5" height="20" font="15"> </text>
+<text top="924" left="135" width="681" height="20" font="3">To  implement  an  audit  logging  mechanism  that  tracks  user  access  and  system  activities, </text>
+<text top="955" left="135" width="571" height="20" font="3">ensuring transparency, accountability, and compliance with security standards. </text>
+<text top="994" left="108" width="8" height="22" font="14">•</text>
+<text top="996" left="116" width="5" height="20" font="15"> </text>
+<text top="996" left="135" width="681" height="20" font="3">To build a scalable and reliable system using cloud technologies such as AWS EC2 and AWS </text>
+<text top="1027" left="135" width="645" height="20" font="3">Lambda, ensuring high availability, flexibility, and efficient processing of real-time data. </text>
+<text top="1067" left="108" width="8" height="22" font="14">•</text>
+<text top="1069" left="116" width="5" height="20" font="15"> </text>
+<text top="1069" left="135" width="681" height="20" font="3">To  improve  overall  brand  management  by  providing  data-driven  insights  that  help </text>
+<text top="1100" left="135" width="585" height="20" font="3">organizations understand customer opinions and enhance engagement strategies. </text>
+<text top="1140" left="135" width="5" height="20" font="3"> </text>
+</page>
+<page number="12" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="429" left="81" width="743" height="483" src="--12_1.jpg"/>
+<text top="82" left="304" width="290" height="23" font="0"><b>4. SYSTEM ARCHITECTURE </b></text>
+<text top="82" left="594" width="5" height="23" font="18"> </text>
+<text top="115" left="81" width="5" height="20" font="3"> </text>
+<text top="145" left="81" width="193" height="20" font="1"><b>4.1 System Architecture  </b></text>
+<text top="174" left="135" width="682" height="20" font="3">The Social Media Sentiment and Brand Safety  System follows a cloud-based, event-driven </text>
+<text top="205" left="81" width="735" height="20" font="3">architecture consisting of data ingestion, processing, analysis, and visualization layers. The system </text>
+<text top="236" left="81" width="735" height="20" font="3">continuously  collects  real-time  data  from  Twitter/X  using  API  integration.  The  backend  processes </text>
+<text top="267" left="81" width="735" height="20" font="3">incoming  data  using  AWS  services  and  machine  learning  models  to  analyze  sentiment  and  detect </text>
+<text top="298" left="81" width="735" height="20" font="3">harmful content. Processed data is stored in a scalable data lake, and insights are presented through a </text>
+<text top="330" left="81" width="736" height="20" font="3">visual dashboard. The entire system is deployed on AWS to ensure scalability, reliability, and secure </text>
+<text top="361" left="81" width="82" height="20" font="3">operation.. </text>
+<text top="401" left="447" width="5" height="20" font="3"> </text>
+<text top="913" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="943" left="182" width="534" height="20" font="1"><b>Figure 4.1: System Social Media Sentiment and Brand Safety System </b></text>
+<text top="973" left="81" width="5" height="22" font="6"><b> </b></text>
+<text top="1004" left="81" width="602" height="20" font="3">The following section explains the architecture and working process of the system: </text>
+<text top="1044" left="108" width="8" height="22" font="14">•</text>
+<text top="1045" left="116" width="5" height="20" font="15"> </text>
+<text top="1046" left="135" width="653" height="20" font="3">The system begins with the Twitter/X API, which streams real-time tweets, mentions, and </text>
+<text top="1077" left="135" width="261" height="20" font="3">hashtags related to a brand or topic. </text>
+<text top="1116" left="108" width="8" height="22" font="14">•</text>
+<text top="1118" left="116" width="5" height="20" font="15"> </text>
+<text top="1118" left="135" width="674" height="20" font="3">The collected data is sent to an AWS EC2 instance, where the main application is hosted and </text>
+<text top="1149" left="135" width="271" height="20" font="3">initial request handling is performed. </text>
+</page>
+<page number="13" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="19" size="19" family="BCDJEE+SymbolMT" color="#000000"/>
+	<fontspec id="20" size="19" family="BCDKEE+ArialMT" color="#000000"/>
+<text top="81" left="108" width="8" height="22" font="14">•</text>
+<text top="83" left="116" width="5" height="20" font="15"> </text>
+<text top="83" left="135" width="669" height="20" font="3">Incoming data is processed using AWS Lambda functions, enabling serverless and real-time </text>
+<text top="114" left="135" width="383" height="20" font="3">data processing without manual server management. </text>
+<text top="153" left="108" width="8" height="22" font="14">•</text>
+<text top="155" left="116" width="5" height="20" font="15"> </text>
+<text top="156" left="135" width="676" height="20" font="3">The system performs text preprocessing, including removal of emojis, special characters, and </text>
+<text top="186" left="135" width="274" height="20" font="3">noise, preparing the data for analysis. </text>
+<text top="226" left="108" width="8" height="22" font="14">•</text>
+<text top="228" left="116" width="5" height="20" font="15"> </text>
+<text top="228" left="135" width="616" height="20" font="3">The cleaned data is passed to the machine learning model, which performs sentiment </text>
+<text top="259" left="135" width="573" height="20" font="3">classification (Positive, Negative, Neutral) and detects toxic or hateful content. </text>
+<text top="298" left="108" width="8" height="22" font="14">•</text>
+<text top="300" left="116" width="5" height="20" font="15"> </text>
+<text top="300" left="135" width="676" height="20" font="3">Processed and raw data are stored in a cloud-based data lake (Amazon S3), allowing efficient </text>
+<text top="331" left="135" width="430" height="20" font="3">storage and retrieval of large volumes of unstructured data. </text>
+<text top="371" left="108" width="8" height="22" font="14">•</text>
+<text top="373" left="116" width="5" height="20" font="15"> </text>
+<text top="373" left="135" width="652" height="20" font="3">A backend application (Flask) manages communication between components and handles </text>
+<text top="404" left="135" width="207" height="20" font="3">data flow across the system. </text>
+<text top="443" left="108" width="8" height="22" font="14">•</text>
+<text top="445" left="116" width="5" height="20" font="15"> </text>
+<text top="445" left="135" width="641" height="20" font="3">The analyzed results are displayed through a visual dashboard, showing brand sentiment </text>
+<text top="476" left="135" width="347" height="20" font="3">trends and overall mood (positive vs. negative). </text>
+<text top="516" left="108" width="8" height="22" font="14">•</text>
+<text top="517" left="116" width="5" height="20" font="15"> </text>
+<text top="518" left="135" width="665" height="20" font="3">The system includes security mechanisms such as secure API key management, IAM-based </text>
+<text top="549" left="135" width="441" height="20" font="3">access control, and encrypted communication using HTTPS. </text>
+<text top="588" left="108" width="8" height="22" font="14">•</text>
+<text top="590" left="116" width="5" height="20" font="15"> </text>
+<text top="590" left="135" width="654" height="20" font="3">An audit logging system tracks access to data and system activities, ensuring transparency </text>
+<text top="621" left="135" width="142" height="20" font="3">and accountability. </text>
+<text top="660" left="108" width="8" height="22" font="14">•</text>
+<text top="662" left="116" width="5" height="20" font="15"> </text>
+<text top="662" left="135" width="672" height="20" font="3">AWS monitoring services (such as CloudWatch) are used to track logs, system performance, </text>
+<text top="693" left="135" width="217" height="20" font="3">and ensure reliable operation. </text>
+<text top="733" left="108" width="9" height="24" font="19">•</text>
+<text top="735" left="117" width="5" height="22" font="20"> </text>
+<text top="736" left="135" width="671" height="20" font="3">The entire system is deployed in a cloud environment, ensuring scalability, high availability, </text>
+<text top="769" left="135" width="390" height="20" font="3">and efficient real-time processing of social media data</text>
+<text top="767" left="525" width="10" height="22" font="6"><b>. </b></text>
+</page>
+<page number="14" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="21" size="18" family="BCDLEE+Arial" color="#000000"/>
+<text top="82" left="163" width="572" height="23" font="0"><b>5. MODULE - 1 (AWS ACADEMY CLOUD FOUNDATIONS) </b></text>
+<text top="120" left="155" width="587" height="20" font="1"><b>EC2 Provisioning, Twitter/X API Integration &amp; Cloud Infrastructure Setup </b></text>
+<text top="160" left="113" width="672" height="20" font="1"><b>AWS Services: EC2, Security Groups, Key Pair, VPC, Gunicorn, IAM Instance Profile </b></text>
+<text top="200" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="240" left="81" width="44" height="20" font="1"><b>Aim: </b></text>
+<text top="280" left="135" width="630" height="20" font="3">To provision and configure an AWS EC2 virtual machine for hosting the Social Media </text>
+<text top="311" left="81" width="728" height="20" font="3">Sentiment and Brand Safety System, integrate Twitter/X API for real-time data collection, set up the </text>
+<text top="342" left="81" width="692" height="20" font="3">Python environment with required libraries, configure security groups with appropriate firewall </text>
+<text top="373" left="81" width="689" height="20" font="3">rules, and deploy the application using Gunicorn production server with auto-restart capability. </text>
+<text top="413" left="81" width="23" height="20" font="1"><b>5.1</b></text>
+<text top="413" left="104" width="5" height="20" font="21"><b> </b></text>
+<text top="413" left="108" width="84" height="20" font="1"><b>Procedure </b></text>
+<text top="453" left="81" width="47" height="20" font="1"><b>Step 1</b></text>
+<text top="453" left="129" width="169" height="20" font="3">: Launch EC2 Instance </text>
+<text top="485" left="108" width="8" height="22" font="14">•</text>
+<text top="487" left="116" width="5" height="20" font="15"> </text>
+<text top="487" left="135" width="665" height="20" font="7">Log in to the AWS Management Console → open EC2 Dashboard → click Launch Instance</text>
+<text top="487" left="800" width="9" height="20" font="3">. </text>
+<text top="519" left="108" width="8" height="22" font="14">•</text>
+<text top="521" left="116" width="5" height="20" font="15"> </text>
+<text top="522" left="135" width="579" height="20" font="3"> Set instance name social-media-monitor and choose Ubuntu Server 24.04 LTS. </text>
+<text top="553" left="108" width="8" height="22" font="14">•</text>
+<text top="555" left="116" width="5" height="20" font="15"> </text>
+<text top="556" left="135" width="657" height="20" font="3"> Select instance type t3.micro, configure 8 GB gp3 storage, and choose appropriate region. </text>
+<text top="588" left="81" width="53" height="20" font="1"><b>Step 2:</b></text>
+<text top="588" left="134" width="233" height="20" font="3"> Create Key Pair and IAM Role </text>
+<text top="620" left="108" width="8" height="22" font="14">•</text>
+<text top="622" left="116" width="5" height="20" font="15"> </text>
+<text top="622" left="135" width="617" height="20" font="3">Create and download a key pair (e.g., brand-key.pem) for secure SSH authentication. </text>
+<text top="654" left="108" width="8" height="22" font="14">•</text>
+<text top="656" left="116" width="5" height="20" font="15"> </text>
+<text top="657" left="135" width="625" height="20" font="3"> Attach an IAM role to allow secure access to AWS services like S3 and CloudWatch. </text>
+<text top="689" left="81" width="53" height="20" font="1"><b>Step 3:</b></text>
+<text top="689" left="134" width="197" height="20" font="3"> Configure Security Group </text>
+<text top="721" left="108" width="8" height="22" font="14">•</text>
+<text top="723" left="116" width="5" height="20" font="15"> </text>
+<text top="724" left="135" width="373" height="20" font="3">Add inbound rule SSH (Port 22) for remote access. </text>
+<text top="756" left="108" width="8" height="22" font="14">•</text>
+<text top="757" left="116" width="5" height="20" font="15"> </text>
+<text top="758" left="135" width="519" height="20" font="3">Add inbound rule HTTP (Port 80) for browser-based dashboard access. </text>
+<text top="790" left="108" width="8" height="22" font="14">•</text>
+<text top="791" left="116" width="5" height="20" font="15"> </text>
+<text top="792" left="135" width="507" height="20" font="3"> Add Custom TCP (Port 5000) for Flask/Gunicorn application access. </text>
+<text top="824" left="81" width="53" height="20" font="1"><b>Step 4:</b></text>
+<text top="824" left="134" width="244" height="20" font="3"> Connect and Setup Environment </text>
+<text top="857" left="108" width="8" height="22" font="14">•</text>
+<text top="858" left="116" width="5" height="20" font="15"> </text>
+<text top="859" left="135" width="556" height="20" font="3">Wait until the instance reaches Running state and note the Public IP address. </text>
+<text top="891" left="108" width="8" height="22" font="14">•</text>
+<text top="892" left="116" width="5" height="20" font="15"> </text>
+<text top="893" left="135" width="503" height="20" font="3">Connect to the EC2 instance using SSH and update system packages. </text>
+<text top="925" left="108" width="8" height="22" font="14">•</text>
+<text top="926" left="116" width="5" height="20" font="15"> </text>
+<text top="927" left="135" width="648" height="20" font="3"> Install Python 3 and required libraries such as Flask, Pandas, NumPy, and NLP libraries. </text>
+<text top="960" left="81" width="53" height="20" font="1"><b>Step 5:</b></text>
+<text top="960" left="134" width="157" height="20" font="3"> Upload Project Files </text>
+<text top="992" left="108" width="8" height="22" font="14">•</text>
+<text top="993" left="116" width="5" height="20" font="15"> </text>
+<text top="994" left="135" width="647" height="20" font="3">Create project directory (e.g., ~/social_media_project/) with folders for backend, models, </text>
+<text top="1017" left="135" width="191" height="20" font="3">templates, and static files. </text>
+<text top="1050" left="108" width="8" height="22" font="14">•</text>
+<text top="1051" left="116" width="5" height="20" font="15"> </text>
+<text top="1052" left="135" width="660" height="20" font="3"> Upload files such as app.py, sentiment_model.pkl, preprocessing scripts, HTML, and CSS </text>
+<text top="1075" left="135" width="85" height="20" font="3">using SCP. </text>
+<text top="1108" left="81" width="53" height="20" font="1"><b>Step 6:</b></text>
+<text top="1108" left="134" width="206" height="20" font="3"> Configure Gunicorn Server </text>
+</page>
+<page number="15" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="752" left="164" width="566" height="371" src="--15_1.jpg"/>
+<text top="81" left="113" width="8" height="22" font="14">•</text>
+<text top="83" left="122" width="5" height="20" font="15"> </text>
+<text top="83" left="140" width="647" height="20" font="3">Install and configure Gunicorn to run the Flask application with multiple workers on port </text>
+<text top="107" left="140" width="45" height="20" font="3">5000. </text>
+<text top="139" left="113" width="8" height="22" font="14">•</text>
+<text top="141" left="122" width="5" height="20" font="15"> </text>
+<text top="141" left="140" width="615" height="20" font="3">Add a crontab entry (@reboot) to automatically restart the application when the EC2 </text>
+<text top="165" left="140" width="125" height="20" font="3">instance reboots. </text>
+<text top="197" left="140" width="5" height="20" font="3"> </text>
+<text top="230" left="81" width="207" height="20" font="1"><b>EC2 Instance Specification</b></text>
+<text top="230" left="288" width="5" height="20" font="3"> </text>
+<text top="267" left="94" width="115" height="20" font="1"><b>Instance Name</b></text>
+<text top="267" left="208" width="5" height="20" font="3"> </text>
+<text top="267" left="337" width="102" height="20" font="3">Twitterlistner </text>
+<text top="310" left="94" width="89" height="20" font="1"><b>Instance ID</b></text>
+<text top="310" left="183" width="5" height="20" font="3"> </text>
+<text top="310" left="337" width="165" height="20" font="3">i-092b32395adc1de37 </text>
+<text top="353" left="94" width="157" height="20" font="1"><b>Public IPv4 Address</b></text>
+<text top="353" left="251" width="5" height="20" font="3"> </text>
+<text top="353" left="337" width="108" height="20" font="3">54.206.195.11 </text>
+<text top="396" left="94" width="138" height="20" font="1"><b>Operating System</b></text>
+<text top="396" left="232" width="5" height="20" font="3"> </text>
+<text top="396" left="337" width="296" height="20" font="3">Ubuntu Server 24.04.3 LTS (64-bit x86) </text>
+<text top="439" left="94" width="109" height="20" font="1"><b>Instance Type</b></text>
+<text top="439" left="202" width="5" height="20" font="3"> </text>
+<text top="439" left="337" width="375" height="20" font="3">t3.micro - 2 vCPU, 1 GB RAM (Free Tier Eligible) </text>
+<text top="481" left="94" width="59" height="20" font="1"><b>Storage</b></text>
+<text top="481" left="153" width="5" height="20" font="3"> </text>
+<text top="481" left="337" width="223" height="20" font="3">30 GB gp3 EBS Root Volume </text>
+<text top="524" left="94" width="93" height="20" font="1"><b>Region / AZ</b></text>
+<text top="524" left="187" width="5" height="20" font="3"> </text>
+<text top="524" left="337" width="147" height="20" font="3">United State (Ohio) </text>
+<text top="567" left="94" width="163" height="20" font="1"><b>IAM Instance Profile</b></text>
+<text top="567" left="257" width="5" height="20" font="3"> </text>
+<text top="567" left="337" width="180" height="20" font="3">EC2-Monitoring Access </text>
+<text top="610" left="94" width="165" height="20" font="1"><b>Security Group Ports</b></text>
+<text top="610" left="259" width="5" height="20" font="3"> </text>
+<text top="610" left="337" width="316" height="20" font="3">22 (SSH), 80 (HTTP), 5000 (Custom TCP) </text>
+<text top="653" left="94" width="68" height="20" font="1"><b>Key Pair</b></text>
+<text top="653" left="162" width="5" height="20" font="3"> </text>
+<text top="653" left="337" width="368" height="20" font="3">Tweet-key.pem (RSA 2048-bit, OpenSSH format) </text>
+<text top="689" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="719" left="360" width="177" height="20" font="1"><b>IMPLEMENTATION </b></text>
+<text top="1124" left="102" width="693" height="20" font="1"><b>Figure 5.1: Backend Deployment and Frontend Integration Workflow of the Social Media </b></text>
+<text top="1144" left="308" width="282" height="20" font="1"><b>Sentiment and Brand Safety System </b></text>
+</page>
+<page number="16" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="191" left="84" width="725" height="374" src="--16_1.jpg"/>
+<image top="722" left="84" width="725" height="386" src="--16_2.jpg"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="127" height="20" font="1"><b>5.2. Screenshots </b></text>
+<text top="141" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="171" left="443" width="8" height="20" font="3">c</text>
+<text top="549" left="809" width="5" height="20" font="3"> </text>
+<text top="574" left="92" width="713" height="20" font="1"><b>Screenshot 1: EC2 Launch Instance - AMI Selection, Instance Type, Key Pair Configuration </b></text>
+<text top="604" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="634" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="664" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="693" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1093" left="809" width="5" height="20" font="3"> </text>
+<text top="1119" left="91" width="329" height="20" font="1"><b>Screenshot 2: EC2 Instance Configuration </b></text>
+<text top="1119" left="421" width="9" height="20" font="12"><b>–</b></text>
+<text top="1119" left="430" width="376" height="20" font="1"><b> Social Media Sentiment &amp; Brand Safety System </b></text>
+<text top="1149" left="447" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="17" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="140" left="81" width="742" height="373" src="--17_1.png"/>
+<image top="671" left="227" width="440" height="424" src="--17_2.png"/>
+<text top="82" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="447" width="5" height="20" font="3"> </text>
+<text top="498" left="824" width="5" height="20" font="3"> </text>
+<text top="524" left="108" width="682" height="20" font="1"><b>Screenshot 3: EC2 Instance Details - IAM Role, VPC, Availability Zone, Security Group </b></text>
+<text top="553" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="583" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="613" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="642" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1081" left="667" width="5" height="20" font="3"> </text>
+<text top="1106" left="96" width="706" height="20" font="1"><b>Screenshot 4: SSH Terminal - Successfully Connected to EC2 Ubuntu 24.04.3 LTS Instance </b></text>
+<text top="1136" left="447" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="18" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="170" left="179" width="535" height="688" src="--18_1.jpg"/>
+<text top="82" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="141" left="81" width="170" height="20" font="1"><b>5.3 Activity Diagram  </b></text>
+<text top="843" left="714" width="5" height="20" font="1"><b> </b></text>
+<text top="868" left="141" width="30" height="20" font="1"><b>Fig </b></text>
+<text top="868" left="170" width="9" height="20" font="12"><b>–</b></text>
+<text top="868" left="179" width="577" height="20" font="1"><b> 5.2: Activity Diagram for AWS EC2 Provisioning and Environment Setup </b></text>
+<text top="898" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="928" left="81" width="80" height="20" font="1"><b>5.4. Result</b></text>
+<text top="928" left="161" width="5" height="20" font="3"> </text>
+<text top="958" left="135" width="133" height="20" font="3">The EC2 instance </text>
+<text top="958" left="269" width="164" height="20" font="1"><b>social-media-monitor</b></text>
+<text top="958" left="433" width="383" height="20" font="3"> was successfully launched with Ubuntu 24.04 LTS, </text>
+<text top="989" left="81" width="735" height="20" font="3">and the required Python environment (Flask, Pandas, NumPy, Scikit-learn, Boto3) was installed and </text>
+<text top="1020" left="81" width="735" height="20" font="3">verified. All project files, including the sentiment analysis model, were deployed on the server, and </text>
+<text top="1051" left="81" width="337" height="20" font="3">Gunicorn is running with auto-restart enabled. </text>
+<text top="1091" left="81" width="735" height="20" font="3">The system is integrated with the Twitter/X API for real-time data collection, processed using AWS </text>
+<text top="1122" left="81" width="731" height="20" font="3">Lambda, and stored in Amazon S3. The application is accessible via a web interface and provides real-</text>
+<text top="1153" left="81" width="377" height="20" font="3">time sentiment analysis and toxic content detection. </text>
+</page>
+<page number="19" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="82" left="170" width="16" height="23" font="0"><b>6.</b></text>
+<text top="82" left="186" width="5" height="23" font="18"> </text>
+<text top="82" left="191" width="537" height="23" font="0"><b>MODULE - 2  (AWS ACADEMY DATA ENGINEERING) </b></text>
+<text top="127" left="172" width="553" height="20" font="1"><b>Real-Time Tweet Processing, Data Cleaning &amp; Serverless Data Pipeline </b></text>
+<text top="161" left="231" width="436" height="20" font="1"><b>AWS Services: EC2, AWS Lambda, API Gateway, IAM </b></text>
+<text top="195" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="228" left="81" width="44" height="20" font="1"><b>Aim: </b></text>
+<text top="262" left="135" width="667" height="20" font="3">To process and transform real-time tweet data collected from the Twitter/X API into a clean </text>
+<text top="293" left="81" width="703" height="20" font="3">and structured format suitable for analysis. To implement efficient data preprocessing techniques </text>
+<text top="324" left="81" width="678" height="20" font="3">such as noise removal, normalization, and validation to improve data quality. To utilize AWS </text>
+<text top="356" left="81" width="701" height="20" font="3">Lambda for scalable and serverless data processing without increasing load on the EC2 instance. </text>
+<text top="396" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="436" left="81" width="111" height="20" font="1"><b>6.1. Procedure</b></text>
+<text top="436" left="192" width="5" height="20" font="3"> </text>
+<text top="476" left="81" width="381" height="20" font="1"><b>Step 1: Receive Real-Time Tweet Data from EC2 </b></text>
+<text top="508" left="108" width="8" height="22" font="14">•</text>
+<text top="510" left="116" width="5" height="20" font="15"> </text>
+<text top="510" left="135" width="661" height="20" font="3">The EC2 instance continuously listens to the Twitter/X API and collects tweets in real time </text>
+<text top="542" left="108" width="8" height="22" font="14">•</text>
+<text top="544" left="116" width="5" height="20" font="15"> </text>
+<text top="544" left="135" width="594" height="20" font="3"> Incoming tweet data is received in JSON format containing text, user details, and </text>
+<text top="568" left="135" width="91" height="20" font="3">timestamps. </text>
+<text top="600" left="108" width="8" height="22" font="14">•</text>
+<text top="602" left="116" width="5" height="20" font="15"> </text>
+<text top="602" left="135" width="629" height="20" font="3"> The collected raw data is forwarded to the processing layer for further transformation. </text>
+<text top="635" left="81" width="417" height="20" font="1"><b>Step 2: Create AWS Lambda Function for Processing </b></text>
+<text top="667" left="108" width="8" height="22" font="14">•</text>
+<text top="669" left="116" width="5" height="20" font="15"> </text>
+<text top="669" left="135" width="520" height="20" font="7">Navigate to AWS Management Console → open AWS Lambda service.</text>
+<text top="669" left="655" width="5" height="20" font="3"> </text>
+<text top="701" left="108" width="8" height="22" font="14">•</text>
+<text top="703" left="116" width="5" height="20" font="15"> </text>
+<text top="703" left="135" width="394" height="20" font="7">Click on “Create Function” and select Python runtime.</text>
+<text top="703" left="529" width="5" height="20" font="3"> </text>
+<text top="735" left="108" width="8" height="22" font="14">•</text>
+<text top="737" left="116" width="5" height="20" font="15"> </text>
+<text top="737" left="135" width="387" height="20" font="3"> Name the function (e.g., tweet-processing-function). </text>
+<text top="769" left="108" width="8" height="22" font="14">•</text>
+<text top="771" left="116" width="5" height="20" font="15"> </text>
+<text top="771" left="135" width="524" height="20" font="3"> Configure basic execution settings and create the function successfully. </text>
+<text top="804" left="81" width="375" height="20" font="1"><b>Step 3: Configure Lambda Trigger / Integration </b></text>
+<text top="836" left="113" width="8" height="22" font="14">•</text>
+<text top="838" left="121" width="5" height="20" font="15"> </text>
+<text top="838" left="140" width="565" height="20" font="3">Integrate Lambda with EC2 backend using API Gateway or direct invocation. </text>
+<text top="870" left="113" width="8" height="22" font="14">•</text>
+<text top="872" left="121" width="5" height="20" font="15"> </text>
+<text top="872" left="140" width="612" height="20" font="3"> Configure the system so that each incoming tweet is sent to Lambda for processing. </text>
+<text top="904" left="113" width="8" height="22" font="14">•</text>
+<text top="906" left="121" width="5" height="20" font="15"> </text>
+<text top="906" left="140" width="488" height="20" font="3"> Ensure real-time invocation of Lambda for efficient data handling. </text>
+<text top="939" left="81" width="349" height="20" font="1"><b>Step 4: Implement Text Cleaning in Lambda </b></text>
+<text top="971" left="108" width="8" height="22" font="14">•</text>
+<text top="973" left="116" width="5" height="20" font="15"> </text>
+<text top="973" left="135" width="425" height="20" font="3">Write Python code inside Lambda to preprocess tweet text.</text>
+<text top="973" left="561" width="5" height="20" font="1"><b> </b></text>
+<text top="1005" left="108" width="8" height="22" font="14">•</text>
+<text top="1007" left="116" width="5" height="20" font="15"> </text>
+<text top="1007" left="135" width="497" height="20" font="3">Remove emojis, URLs, hashtags symbols (#), and special characters.</text>
+<text top="1007" left="632" width="5" height="20" font="1"><b> </b></text>
+<text top="1039" left="108" width="8" height="22" font="14">•</text>
+<text top="1041" left="116" width="5" height="20" font="15"> </text>
+<text top="1041" left="135" width="307" height="20" font="3"> Convert text to lowercase for consistency.</text>
+<text top="1041" left="443" width="5" height="20" font="1"><b> </b></text>
+<text top="1073" left="108" width="8" height="22" font="14">•</text>
+<text top="1075" left="116" width="5" height="20" font="15"> </text>
+<text top="1075" left="135" width="419" height="20" font="3"> Remove unnecessary whitespace and noise from the data.</text>
+<text top="1075" left="555" width="5" height="20" font="1"><b> </b></text>
+<text top="1108" left="81" width="246" height="20" font="1"><b>Step 5: Validate Incoming Data </b></text>
+<text top="1140" left="108" width="8" height="22" font="14">•</text>
+<text top="1142" left="116" width="5" height="20" font="15"> </text>
+<text top="1142" left="135" width="441" height="20" font="3">Check whether the tweet contains valid and meaningful text. </text>
+</page>
+<page number="20" position="absolute" top="0" left="0" height="1262" width="892">
+	<fontspec id="22" size="18" family="BCDEEE+TimesNewRomanPS" color="#771f6c"/>
+<text top="81" left="108" width="8" height="22" font="14">•</text>
+<text top="83" left="116" width="5" height="20" font="15"> </text>
+<text top="83" left="135" width="346" height="20" font="3">Filter out empty, null, or irrelevant data entries. </text>
+<text top="115" left="108" width="8" height="22" font="14">•</text>
+<text top="117" left="116" width="5" height="20" font="15"> </text>
+<text top="117" left="135" width="447" height="20" font="3"> Ensure only clean and useful data is passed to the next stage. </text>
+<text top="150" left="81" width="373" height="20" font="1"><b>Step 6: Transform Data into Structured Format </b></text>
+<text top="182" left="113" width="8" height="22" font="14">•</text>
+<text top="184" left="121" width="5" height="20" font="15"> </text>
+<text top="184" left="140" width="367" height="20" font="3">Convert cleaned text into structured JSON format. </text>
+<text top="216" left="113" width="8" height="22" font="14">•</text>
+<text top="218" left="121" width="5" height="20" font="15"> </text>
+<text top="218" left="140" width="528" height="20" font="3">Add additional fields such as timestamp, tweet ID, and user information. </text>
+<text top="250" left="113" width="8" height="22" font="14">•</text>
+<text top="252" left="121" width="5" height="20" font="15"> </text>
+<text top="252" left="140" width="438" height="20" font="3"> Prepare the final processed data for machine learning input. </text>
+<text top="285" left="81" width="297" height="20" font="1"><b>Step 7: Return Processed Data to EC2 </b></text>
+<text top="317" left="113" width="8" height="22" font="14">•</text>
+<text top="319" left="121" width="5" height="20" font="15"> </text>
+<text top="319" left="140" width="635" height="20" font="3">After processing, Lambda returns cleaned and structured data back to the EC2 instance. </text>
+<text top="351" left="113" width="8" height="22" font="14">•</text>
+<text top="353" left="121" width="5" height="20" font="15"> </text>
+<text top="353" left="140" width="497" height="20" font="3"> Ensure smooth communication between Lambda and EC2 backend. </text>
+<text top="385" left="113" width="8" height="22" font="14">•</text>
+<text top="387" left="121" width="5" height="20" font="15"> </text>
+<text top="387" left="140" width="343" height="20" font="3"> Maintain low latency for real-time processing. </text>
+<text top="420" left="81" width="306" height="20" font="1"><b>Step 8: Verify Data Processing Pipeline </b></text>
+<text top="452" left="108" width="8" height="22" font="14">•</text>
+<text top="454" left="116" width="5" height="20" font="15"> </text>
+<text top="454" left="135" width="359" height="20" font="3">Test the entire pipeline by sending sample tweets.</text>
+<text top="454" left="494" width="5" height="20" font="1"><b> </b></text>
+<text top="486" left="108" width="8" height="22" font="14">•</text>
+<text top="488" left="116" width="5" height="20" font="15"> </text>
+<text top="488" left="135" width="385" height="20" font="3"> Verify that data is properly cleaned and transformed.</text>
+<text top="488" left="520" width="5" height="20" font="1"><b> </b></text>
+<text top="521" left="108" width="8" height="22" font="14">•</text>
+<text top="522" left="116" width="5" height="20" font="15"> </text>
+<text top="523" left="135" width="408" height="20" font="3"> Ensure processed output is ready for sentiment analysis.</text>
+<text top="523" left="544" width="5" height="20" font="1"><b> </b></text>
+<text top="555" left="135" width="5" height="20" font="3"> </text>
+<text top="588" left="81" width="327" height="20" font="1"><b>Real-Time Data Processing Configuration </b></text>
+<text top="619" left="130" width="56" height="20" font="22"><b>Service</b></text>
+<text top="619" left="186" width="5" height="20" font="1"><b> </b></text>
+<text top="619" left="305" width="109" height="20" font="22"><b>Configuration</b></text>
+<text top="619" left="414" width="5" height="20" font="1"><b> </b></text>
+<text top="619" left="618" width="63" height="20" font="22"><b>Purpose</b></text>
+<text top="619" left="681" width="5" height="20" font="1"><b> </b></text>
+<text top="658" left="89" width="39" height="20" font="1"><b>EC2 </b></text>
+<text top="658" left="242" width="75" height="20" font="3">Twitter/X </text>
+<text top="658" left="351" width="33" height="20" font="3">API </text>
+<text top="658" left="418" width="63" height="20" font="3">Listener </text>
+<text top="679" left="242" width="165" height="20" font="3">configured in backend </text>
+<text top="658" left="493" width="318" height="20" font="3">Collects real-time tweets and forwards data </text>
+<text top="679" left="493" width="107" height="20" font="3">for processing </text>
+<text top="709" left="89" width="115" height="20" font="1"><b>AWS Lambda </b></text>
+<text top="709" left="242" width="56" height="20" font="3">Python </text>
+<text top="709" left="329" width="64" height="20" font="3">function </text>
+<text top="709" left="426" width="51" height="20" font="3">(tweet-</text>
+<text top="730" left="242" width="154" height="20" font="3">processing-function) </text>
+<text top="709" left="493" width="318" height="20" font="3">Processes  incoming  tweets  (cleaning  and </text>
+<text top="730" left="493" width="117" height="20" font="3">transformation) </text>
+<text top="773" left="89" width="108" height="20" font="1"><b>API Gateway </b></text>
+<text top="773" left="242" width="239" height="20" font="3">REST  API  endpoint  connected </text>
+<text top="794" left="242" width="82" height="20" font="3">to Lambda </text>
+<text top="773" left="493" width="318" height="20" font="3">Triggers  Lambda  function  for  real-time </text>
+<text top="794" left="493" width="82" height="20" font="3">processing </text>
+<text top="837" left="89" width="128" height="20" font="1"><b>Data Processing </b></text>
+<text top="837" left="242" width="239" height="20" font="3">Text  cleaning  using  NLP </text>
+<text top="857" left="242" width="116" height="20" font="3">(Regex/NLTK) </text>
+<text top="837" left="493" width="318" height="20" font="3">Removes  emojis,  special  characters,  and </text>
+<text top="857" left="493" width="133" height="20" font="3">noise from tweets </text>
+<text top="900" left="89" width="81" height="20" font="1"><b>IAM Role </b></text>
+<text top="900" left="242" width="239" height="20" font="3">EC2  Role  with  Lambda  invoke </text>
+<text top="921" left="242" width="84" height="20" font="3">permission </text>
+<text top="900" left="493" width="318" height="20" font="3">Allows  EC2  to  securely  send  data  to </text>
+<text top="921" left="493" width="64" height="20" font="3">Lambda </text>
+<text top="965" left="89" width="81" height="20" font="1"><b>IAM Role </b></text>
+<text top="965" left="242" width="179" height="20" font="3">Lambda Execution Role </text>
+<text top="965" left="493" width="318" height="20" font="3">Lambda  function  writes  API  scores  to </text>
+<text top="985" left="493" width="91" height="20" font="3">DynamoDB </text>
+<text top="1028" left="89" width="102" height="20" font="1"><b>Output Data </b></text>
+<text top="1028" left="242" width="179" height="20" font="3">Structured JSON format </text>
+<text top="1028" left="493" width="318" height="20" font="3">Faculty  read-only  access  satisfying  access </text>
+<text top="1049" left="493" width="147" height="20" font="3">control requirement </text>
+<text top="1079" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1109" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1139" left="447" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="21" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="700" left="108" width="677" height="358" src="--21_1.jpg"/>
+<image top="169" left="97" width="726" height="391" src="--21_2.jpg"/>
+<text top="82" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="360" width="177" height="20" font="1"><b>IMPLEMENTATION </b></text>
+<text top="141" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="561" left="110" width="677" height="20" font="1"><b>Figure 6.1: Real-Time Twitter/X Data Streaming and Processing Pipeline for Sentiment </b></text>
+<text top="581" left="384" width="129" height="20" font="1"><b>Analysis System </b></text>
+<text top="611" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="641" left="81" width="127" height="20" font="1"><b>6.2. Screenshots </b></text>
+<text top="671" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1041" left="785" width="5" height="20" font="3"> </text>
+<text top="1067" left="96" width="705" height="20" font="1"><b>Screenshot 1: AWS Lambda Function for Real-Time Tweet Data Processing, Cleaning, and </b></text>
+<text top="1088" left="385" width="127" height="20" font="1"><b>Transformation </b></text>
+<text top="1118" left="447" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="22" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="81" left="81" width="731" height="385" src="--22_1.jpg"/>
+<image top="585" left="81" width="731" height="399" src="--22_2.jpg"/>
+<text top="450" left="812" width="5" height="20" font="3"> </text>
+<text top="476" left="115" width="667" height="20" font="1"><b>Screenshot 2: API Gateway Integration with AWS Lambda for Real-Time Tweet Data </b></text>
+<text top="496" left="405" width="87" height="20" font="1"><b>Processing </b></text>
+<text top="526" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="556" left="447" width="5" height="20" font="3"> </text>
+<text top="968" left="812" width="5" height="20" font="3"> </text>
+<text top="993" left="447" width="5" height="20" font="3"> </text>
+<text top="1023" left="105" width="687" height="20" font="1"><b>Screenshot 3: Configuration of AWS Lambda Function with API Gateway Trigger in the </b></text>
+<text top="1044" left="347" width="205" height="20" font="1"><b>Tweet Processing Pipeline </b></text>
+<text top="1073" left="81" width="5" height="20" font="3"> </text>
+<text top="1103" left="81" width="5" height="20" font="3"> </text>
+<text top="1133" left="81" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="23" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="170" left="146" width="601" height="741" src="--23_1.jpg"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="170" height="20" font="1"><b>6.3. Activity Diagram </b></text>
+<text top="141" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="895" left="747" width="5" height="20" font="1"><b> </b></text>
+<text top="921" left="81" width="30" height="20" font="1"><b>Fig </b></text>
+<text top="921" left="111" width="9" height="20" font="12"><b>–</b></text>
+<text top="921" left="120" width="697" height="20" font="1"><b> 6.2: Data Engineering Workflow for Real-Time Tweet Processing and Sentiment Analysis </b></text>
+<text top="951" left="81" width="5" height="20" font="3"> </text>
+<text top="980" left="81" width="85" height="20" font="1"><b>6.4. Result </b></text>
+<text top="1014" left="102" width="714" height="20" font="3">     The  system  maintains  a  continuously  updated,  dual-layer  data  lake  in  MongoDB  Atlas </text>
+<text top="1045" left="102" width="714" height="20" font="3">containing  raw  and  preprocessed  tweet  data.  The  EC2-hosted  listener  maintains  a  persistent </text>
+<text top="1076" left="102" width="714" height="20" font="3">connection to the Twitter/X API ensuring uninterrupted real-time data ingestion. The preprocessing </text>
+<text top="1107" left="102" width="714" height="20" font="3">pipeline  successfully  eliminates  noise,  producing  a  clean  text  corpus  ready  for  sentiment </text>
+<text top="1138" left="102" width="104" height="20" font="3">classification. </text>
+</page>
+<page number="24" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="82" left="81" width="5" height="20" font="3"> </text>
+<text top="112" left="167" width="564" height="23" font="0"><b>7. MODULE - 3  (AWS ACADEMY MACHINE LEARNING) </b></text>
+<text top="149" left="167" width="563" height="20" font="1"><b>Sentiment Analysis Model Development &amp; Real-Time Prediction on EC2 </b></text>
+<text top="183" left="113" width="671" height="20" font="1"><b>Tools: Scikit-learn, Pandas, NumPy, NLP (Regex/Basic Processing), Pickle, Flask (EC2 </b></text>
+<text top="208" left="397" width="104" height="20" font="1"><b>Deployment) </b></text>
+<text top="242" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="276" left="81" width="48" height="20" font="1"><b>Aim:  </b></text>
+<text top="310" left="135" width="674" height="20" font="3">To develop a machine learning model that classifies social media text into positive, negative, </text>
+<text top="341" left="81" width="447" height="20" font="3">or neutral sentiment while detecting toxic or harmful content. </text>
+<text top="372" left="81" width="732" height="20" font="3">To deploy the trained model on an AWS EC2 instance and integrate it with the backend for real-time </text>
+<text top="403" left="81" width="277" height="20" font="3">tweet prediction and brand monitoring</text>
+<text top="403" left="358" width="5" height="20" font="1"><b> </b></text>
+<text top="443" left="81" width="116" height="20" font="1"><b>7.1. Procedure </b></text>
+<text top="473" left="81" width="5" height="20" font="3"> </text>
+<text top="502" left="81" width="279" height="20" font="1"><b>Step 1: Collect and Prepare Dataset </b></text>
+<text top="531" left="108" width="8" height="22" font="14">•</text>
+<text top="533" left="116" width="5" height="20" font="15"> </text>
+<text top="533" left="135" width="534" height="20" font="3">Collect tweet data using Twitter/X API or use publicly available datasets. </text>
+<text top="565" left="108" width="8" height="22" font="14">•</text>
+<text top="567" left="116" width="5" height="20" font="15"> </text>
+<text top="567" left="135" width="506" height="20" font="3"> Include text data representing different sentiments and user opinions. </text>
+<text top="600" left="108" width="8" height="22" font="14">•</text>
+<text top="601" left="116" width="5" height="20" font="15"> </text>
+<text top="602" left="135" width="464" height="20" font="3"> Store the dataset in CSV format for preprocessing and training. </text>
+<text top="634" left="108" width="8" height="22" font="14">•</text>
+<text top="635" left="116" width="5" height="20" font="15"> </text>
+<text top="636" left="135" width="475" height="20" font="3"> Ensure data contains examples of both normal and toxic content. </text>
+<text top="668" left="81" width="210" height="20" font="1"><b>Step 2: Text Preprocessing </b></text>
+<text top="697" left="108" width="8" height="22" font="14">•</text>
+<text top="699" left="116" width="5" height="20" font="15"> </text>
+<text top="699" left="135" width="564" height="20" font="3">Clean the text by removing emojis, special characters, URLs, and stop words. </text>
+<text top="732" left="108" width="8" height="22" font="14">•</text>
+<text top="733" left="116" width="5" height="20" font="15"> </text>
+<text top="734" left="135" width="330" height="20" font="3">Convert all text to lowercase for consistency. </text>
+<text top="766" left="108" width="8" height="22" font="14">•</text>
+<text top="767" left="116" width="5" height="20" font="15"> </text>
+<text top="768" left="135" width="344" height="20" font="3"> Apply tokenization and basic NLP techniques. </text>
+<text top="800" left="108" width="8" height="22" font="14">•</text>
+<text top="802" left="116" width="5" height="20" font="15"> </text>
+<text top="802" left="135" width="415" height="20" font="3">Prepare cleaned data suitable for machine learning input. </text>
+<text top="834" left="81" width="209" height="20" font="1"><b>Step 3: Feature Extraction </b></text>
+<text top="863" left="108" width="8" height="22" font="14">•</text>
+<text top="865" left="116" width="5" height="20" font="15"> </text>
+<text top="866" left="135" width="575" height="20" font="3">Convert text data into numerical format using techniques like TF-IDF or Count </text>
+<text top="889" left="135" width="107" height="20" font="3">Vectorization. </text>
+<text top="921" left="108" width="8" height="22" font="14">•</text>
+<text top="923" left="116" width="5" height="20" font="15"> </text>
+<text top="923" left="135" width="355" height="20" font="3">Extract meaningful features from processed text. </text>
+<text top="955" left="108" width="8" height="22" font="14">•</text>
+<text top="957" left="116" width="5" height="20" font="15"> </text>
+<text top="958" left="135" width="342" height="20" font="3"> Prepare feature vectors for training the model. </text>
+<text top="990" left="81" width="314" height="20" font="1"><b>Step 4: Train Machine Learning Models </b></text>
+<text top="1019" left="108" width="8" height="22" font="14">•</text>
+<text top="1021" left="116" width="5" height="20" font="15"> </text>
+<text top="1021" left="135" width="566" height="20" font="3">Split the dataset into training and testing sets (e.g., 80% training, 20% testing).</text>
+<text top="1021" left="702" width="5" height="20" font="1"><b> </b></text>
+<text top="1053" left="108" width="8" height="22" font="14">•</text>
+<text top="1055" left="116" width="5" height="20" font="15"> </text>
+<text top="1055" left="135" width="555" height="20" font="3">Train models such as Logistic Regression, Naive Bayes, and Random Forest.</text>
+<text top="1055" left="691" width="5" height="20" font="1"><b> </b></text>
+<text top="1087" left="108" width="8" height="22" font="14">•</text>
+<text top="1089" left="116" width="5" height="20" font="15"> </text>
+<text top="1089" left="135" width="467" height="20" font="3"> Evaluate performance using accuracy and classification metrics.</text>
+<text top="1089" left="602" width="5" height="20" font="1"><b> </b></text>
+<text top="1122" left="108" width="8" height="22" font="14">•</text>
+<text top="1123" left="116" width="5" height="20" font="15"> </text>
+<text top="1124" left="135" width="402" height="20" font="3"> Compare results to identify the best-performing model.</text>
+<text top="1124" left="537" width="5" height="20" font="1"><b> </b></text>
+<text top="1156" left="81" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="25" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="756" left="75" width="723" height="341" src="--25_1.jpg"/>
+<text top="82" left="81" width="235" height="20" font="1"><b>Step 5: Select and Save Model </b></text>
+<text top="111" left="108" width="8" height="22" font="14">•</text>
+<text top="113" left="116" width="5" height="20" font="15"> </text>
+<text top="113" left="135" width="414" height="20" font="3">Choose the best model based on accuracy and reliability. </text>
+<text top="145" left="108" width="8" height="22" font="14">•</text>
+<text top="147" left="116" width="5" height="20" font="15"> </text>
+<text top="147" left="135" width="553" height="20" font="3"> Save the trained model using the pickle library (e.g., sentiment_model.pkl). </text>
+<text top="179" left="108" width="8" height="22" font="14">•</text>
+<text top="181" left="116" width="5" height="20" font="15"> </text>
+<text top="181" left="135" width="356" height="20" font="3"> Ensure the model performs well on unseen data. </text>
+<text top="214" left="81" width="368" height="20" font="1"><b>Step 6: Deploy Model for Real-Time Prediction </b></text>
+<text top="243" left="108" width="8" height="22" font="14">•</text>
+<text top="245" left="116" width="5" height="20" font="15"> </text>
+<text top="245" left="135" width="322" height="20" font="3">Upload the trained model to the EC2 server. </text>
+<text top="277" left="108" width="8" height="22" font="14">•</text>
+<text top="279" left="116" width="5" height="20" font="15"> </text>
+<text top="279" left="135" width="499" height="20" font="3">Integrate the model with the Flask backend for real-time predictions. </text>
+<text top="311" left="108" width="8" height="22" font="14">•</text>
+<text top="313" left="116" width="5" height="20" font="15"> </text>
+<text top="313" left="135" width="495" height="20" font="3"> Use the model to classify incoming tweets and detect toxic content. </text>
+<text top="345" left="108" width="8" height="22" font="14">•</text>
+<text top="347" left="116" width="5" height="20" font="15"> </text>
+<text top="347" left="135" width="526" height="20" font="3"> Store prediction results along with processed data in cloud storage (S3). </text>
+<text top="380" left="135" width="5" height="20" font="3"> </text>
+<text top="413" left="81" width="217" height="20" font="1"><b>Model Performance Metrics</b></text>
+<text top="413" left="298" width="5" height="20" font="3"> </text>
+<text top="443" left="145" width="107" height="20" font="22"><b>Class / Metric</b></text>
+<text top="443" left="252" width="5" height="20" font="1"><b> </b></text>
+<text top="443" left="364" width="71" height="20" font="22"><b>Precision</b></text>
+<text top="443" left="435" width="5" height="20" font="1"><b> </b></text>
+<text top="443" left="541" width="48" height="20" font="22"><b>Recall</b></text>
+<text top="443" left="589" width="5" height="20" font="1"><b> </b></text>
+<text top="443" left="697" width="69" height="20" font="22"><b>F1-Score</b></text>
+<text top="443" left="766" width="5" height="20" font="1"><b> </b></text>
+<text top="475" left="89" width="64" height="20" font="1"><b>Positive </b></text>
+<text top="475" left="324" width="36" height="20" font="3">0.90 </text>
+<text top="475" left="490" width="36" height="20" font="3">0.88 </text>
+<text top="475" left="656" width="36" height="20" font="3">0.90 </text>
+<text top="505" left="89" width="71" height="20" font="1"><b>Negative </b></text>
+<text top="505" left="324" width="36" height="20" font="3">0.85 </text>
+<text top="505" left="490" width="36" height="20" font="3">0.91 </text>
+<text top="505" left="656" width="36" height="20" font="3">0.91 </text>
+<text top="536" left="89" width="64" height="20" font="1"><b>Neutral </b></text>
+<text top="536" left="324" width="36" height="20" font="3">0.76 </text>
+<text top="536" left="490" width="36" height="20" font="3">0.82 </text>
+<text top="536" left="656" width="36" height="20" font="3">0.89 </text>
+<text top="566" left="89" width="114" height="20" font="1"><b>Toxic Content </b></text>
+<text top="566" left="324" width="36" height="20" font="3">0.93 </text>
+<text top="566" left="490" width="36" height="20" font="3">0.87 </text>
+<text top="566" left="656" width="36" height="20" font="3">0.89 </text>
+<text top="597" left="89" width="178" height="20" font="1"><b>Overall Test Accuracy </b></text>
+<text top="597" left="324" width="36" height="20" font="1"><b>90%</b></text>
+<text top="597" left="360" width="5" height="20" font="3"> </text>
+<text top="597" left="490" width="10" height="20" font="3">- </text>
+<text top="597" left="656" width="10" height="20" font="3">- </text>
+<text top="627" left="89" width="190" height="20" font="1"><b>5-Fold Cross-Validation </b></text>
+<text top="627" left="324" width="50" height="20" font="1"><b>88.8%</b></text>
+<text top="627" left="374" width="5" height="20" font="3"> </text>
+<text top="627" left="490" width="10" height="20" font="3">- </text>
+<text top="627" left="656" width="10" height="20" font="3">- </text>
+<text top="676" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="706" left="360" width="177" height="20" font="1"><b>IMPLEMENTATION </b></text>
+<text top="736" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1097" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1127" left="86" width="725" height="20" font="1"><b>Figure 7.1: End-to-End System Architecture for Real-Time Twitter/X Sentiment Analysis and </b></text>
+<text top="1148" left="366" width="166" height="20" font="1"><b>Brand Safety System </b></text>
+</page>
+<page number="26" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="170" left="110" width="673" height="348" src="--26_1.jpg"/>
+<image top="638" left="81" width="731" height="397" src="--26_2.jpg"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="141" left="81" width="127" height="20" font="1"><b>7.2. Screenshots </b></text>
+<text top="503" left="783" width="5" height="20" font="3"> </text>
+<text top="529" left="131" width="636" height="20" font="1"><b>Screenshot 1: Implementation of sentimental Analysis Model for Real-Time Tweet </b></text>
+<text top="549" left="394" width="109" height="20" font="1"><b>Classification </b></text>
+<text top="579" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="609" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1018" left="812" width="5" height="20" font="1"><b> </b></text>
+<text top="1044" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1074" left="136" width="625" height="20" font="1"><b>Screenshort 2:Pretained Twitter RoBERTa Model used for Sentimental Analysis </b></text>
+<text top="1103" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1133" left="81" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="27" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="170" left="143" width="606" height="640" src="--27_1.jpg"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="174" height="20" font="1"><b>7.3. Activity Diagram  </b></text>
+<text top="141" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="794" left="750" width="5" height="20" font="1"><b> </b></text>
+<text top="820" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="850" left="104" width="30" height="20" font="1"><b>Fig </b></text>
+<text top="850" left="134" width="9" height="20" font="12"><b>–</b></text>
+<text top="850" left="143" width="650" height="20" font="1"><b> 7.2: Activity Diagram Showing Model Performance Metrics and Evaluation Results </b></text>
+<text top="879" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="909" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="939" left="81" width="80" height="20" font="1"><b>7.4. Result</b></text>
+<text top="939" left="161" width="5" height="20" font="3"> </text>
+<text top="968" left="135" width="681" height="20" font="3">The Random Forest Classifier was successfully trained achieving 97% test accuracy and 97.8% </text>
+<text top="993" left="81" width="736" height="20" font="3">cross-validation score across all seven engineering departments. Per-class metrics: Ready - Precision </text>
+<text top="1018" left="81" width="736" height="20" font="3">0.98, Recall 0.97, F1 0.97; Moderate - Precision 0.95, Recall 0.96, F1 0.96; At Risk - Precision 0.98, </text>
+<text top="1043" left="81" width="735" height="20" font="3">Recall 0.98, F1 0.98. The model is serialized as placement_model.pkl (336 KB) and deployed on EC2. </text>
+<text top="1068" left="81" width="735" height="20" font="3">Real-time predictions are served in under 50 milliseconds per student record. Student records including </text>
+<text top="1093" left="81" width="735" height="20" font="3">all 25 scores and prediction results are successfully written to DynamoDB as confirmed by the live </text>
+<text top="1117" left="81" width="195" height="20" font="3">StudentPerformance table. </text>
+<text top="1154" left="447" width="5" height="20" font="3"> </text>
+<text top="1151" left="663" width="5" height="23" font="0"><b> </b></text>
+</page>
+<page number="28" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="82" left="106" width="686" height="23" font="0"><b>8. MODULE - 4 (AWS ACADEMY CLOUD SECURITY FOUNDATIONS) </b></text>
+<text top="115" left="124" width="650" height="20" font="1"><b>Secure API Management, Access Control &amp; Audit Logging for Brand Safety System </b></text>
+<text top="155" left="126" width="646" height="20" font="1"><b>AWS Services: IAM, Security Groups, Environment Variables, CloudWatch (Logs) </b></text>
+<text top="195" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="229" left="81" width="48" height="20" font="1"><b>Aim:  </b></text>
+<text top="263" left="135" width="660" height="20" font="3">To implement secure access control and protect sensitive data such as API keys used in the </text>
+<text top="294" left="81" width="714" height="20" font="3">Social Media Sentiment and Brand Safety System. To ensure safe communication between system </text>
+<text top="325" left="81" width="657" height="20" font="3">components and prevent unauthorized access to cloud resources.To establish audit logging </text>
+<text top="356" left="81" width="704" height="20" font="3">mechanisms for tracking data access and system activity. To maintain a secure and reliable cloud </text>
+<text top="387" left="81" width="413" height="20" font="3">environment for real-time tweet processing and analysis. </text>
+<text top="427" left="81" width="5" height="20" font="3"> </text>
+<text top="457" left="81" width="159" height="20" font="1"><b>8.1. Implementation </b></text>
+<text top="486" left="81" width="5" height="20" font="3"> </text>
+<text top="516" left="81" width="423" height="20" font="1"><b>Step 1: Secure Twitter/X API Credential Management </b></text>
+<text top="549" left="135" width="659" height="20" font="3">The system securely handles Twitter/X API credentials to prevent unauthorized access and </text>
+<text top="573" left="81" width="59" height="20" font="3">misuse. </text>
+<text top="605" left="113" width="8" height="22" font="14">•</text>
+<text top="607" left="121" width="5" height="20" font="15"> </text>
+<text top="607" left="140" width="540" height="20" font="3">Generate API keys and bearer tokens from the Twitter/X developer portal. </text>
+<text top="639" left="113" width="8" height="22" font="14">•</text>
+<text top="641" left="121" width="5" height="20" font="15"> </text>
+<text top="641" left="140" width="657" height="20" font="3">Store credentials using environment variables in the EC2 instance instead of hardcoding in </text>
+<text top="665" left="140" width="121" height="20" font="3">the source code. </text>
+<text top="697" left="113" width="8" height="22" font="14">•</text>
+<text top="699" left="121" width="5" height="20" font="15"> </text>
+<text top="699" left="140" width="664" height="20" font="3"> Restrict access permissions so that only the backend application can read these credentials. </text>
+<text top="732" left="81" width="357" height="20" font="1"><b>Step 2: Configure IAM Role for EC2 Instance </b></text>
+<text top="764" left="135" width="673" height="20" font="3">To enable secure interaction between EC2 and AWS services, an IAM role is configured and </text>
+<text top="788" left="81" width="178" height="20" font="3">attached to the instance. </text>
+<text top="820" left="108" width="8" height="22" font="14">•</text>
+<text top="822" left="116" width="5" height="20" font="15"> </text>
+<text top="822" left="135" width="570" height="20" font="3">Create an IAM role (e.g., tweet-processing-role) from the AWS IAM Console. </text>
+<text top="854" left="108" width="8" height="22" font="14">•</text>
+<text top="856" left="116" width="5" height="20" font="15"> </text>
+<text top="857" left="135" width="655" height="20" font="3"> Attach required policies to allow controlled access to services such as Lambda invocation </text>
+<text top="880" left="135" width="94" height="20" font="3">and logging. </text>
+<text top="912" left="108" width="8" height="22" font="14">•</text>
+<text top="914" left="116" width="5" height="20" font="15"> </text>
+<text top="914" left="135" width="567" height="20" font="3"> Apply the principle of least privilege by granting only necessary permissions. </text>
+<text top="946" left="108" width="8" height="22" font="14">•</text>
+<text top="948" left="116" width="5" height="20" font="15"> </text>
+<text top="949" left="135" width="647" height="20" font="3"> Attach the IAM role to the EC2 instance to eliminate the need for hardcoded credentials. </text>
+<text top="981" left="81" width="392" height="20" font="1"><b>Step 3: Configure IAM Role for Lambda Function </b></text>
+<text top="1014" left="135" width="602" height="20" font="3">A dedicated IAM role is created to allow secure execution of the Lambda function. </text>
+<text top="1037" left="108" width="8" height="22" font="14">•</text>
+<text top="1039" left="116" width="5" height="20" font="15"> </text>
+<text top="1039" left="135" width="456" height="20" font="3">Create a role (e.g., lambda-processing-role) for AWS Lambda. </text>
+<text top="1062" left="108" width="8" height="22" font="14">•</text>
+<text top="1064" left="116" width="5" height="20" font="15"> </text>
+<text top="1064" left="135" width="620" height="20" font="3"> Attach policies such as AWSLambdaBasicExecutionRole for logging and execution. </text>
+<text top="1087" left="108" width="8" height="22" font="14">•</text>
+<text top="1089" left="116" width="5" height="20" font="15"> </text>
+<text top="1089" left="135" width="478" height="20" font="3"> Ensure the role allows only required actions to maintain security. </text>
+<text top="1112" left="108" width="8" height="22" font="14">•</text>
+<text top="1114" left="116" width="5" height="20" font="15"> </text>
+<text top="1115" left="135" width="546" height="20" font="3">Assign the role to the Lambda function for secure processing of tweet data. </text>
+<text top="1138" left="135" width="5" height="20" font="3"> </text>
+</page>
+<page number="29" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="82" left="81" width="463" height="20" font="1"><b>Step 4: Implement Network Security using Security Groups </b></text>
+<text top="114" left="135" width="595" height="20" font="3">Network-level security is enforced using EC2 security groups acting as a firewall. </text>
+<text top="147" left="113" width="8" height="22" font="14">•</text>
+<text top="148" left="121" width="5" height="20" font="15"> </text>
+<text top="149" left="140" width="670" height="20" font="3">Configure inbound rules to allow only required ports: SSH (22), HTTP (80), and application </text>
+<text top="172" left="140" width="91" height="20" font="3">port (5000). </text>
+<text top="205" left="113" width="8" height="22" font="14">•</text>
+<text top="206" left="121" width="5" height="20" font="15"> </text>
+<text top="207" left="140" width="399" height="20" font="3"> Restrict access to trusted IP ranges wherever possible. </text>
+<text top="239" left="113" width="8" height="22" font="14">•</text>
+<text top="241" left="121" width="5" height="20" font="15"> </text>
+<text top="241" left="140" width="506" height="20" font="3"> Block all unnecessary ports to minimize exposure to external threats. </text>
+<text top="273" left="113" width="8" height="22" font="14">•</text>
+<text top="275" left="121" width="5" height="20" font="15"> </text>
+<text top="275" left="140" width="473" height="20" font="3"> Ensure controlled and secure access to the deployed application. </text>
+<text top="307" left="81" width="336" height="20" font="1"><b>Step 5: Secure Backend Application Access </b></text>
+<text top="340" left="135" width="632" height="20" font="3">The backend application is designed to prevent unauthorized access and protect system </text>
+<text top="364" left="81" width="79" height="20" font="3">endpoints. </text>
+<text top="396" left="108" width="8" height="22" font="14">•</text>
+<text top="398" left="116" width="5" height="20" font="15"> </text>
+<text top="398" left="135" width="363" height="20" font="3">Avoid exposing sensitive API endpoints publicly. </text>
+<text top="431" left="108" width="8" height="22" font="14">•</text>
+<text top="432" left="116" width="5" height="20" font="15"> </text>
+<text top="433" left="135" width="463" height="20" font="3"> Implement input validation to prevent malicious data injection. </text>
+<text top="465" left="108" width="8" height="22" font="14">•</text>
+<text top="466" left="116" width="5" height="20" font="15"> </text>
+<text top="467" left="135" width="580" height="20" font="3"> Ensure only valid and properly formatted requests are processed by the system. </text>
+<text top="499" left="108" width="8" height="22" font="14">•</text>
+<text top="500" left="116" width="5" height="20" font="15"> </text>
+<text top="501" left="135" width="409" height="20" font="3"> Protect API routes from misuse or unauthorized access. </text>
+<text top="533" left="81" width="458" height="20" font="1"><b>Step 6: Enable Logging and Monitoring using CloudWatch </b></text>
+<text top="566" left="135" width="672" height="20" font="3">System activities and execution logs are monitored using AWS CloudWatch for security and </text>
+<text top="590" left="81" width="85" height="20" font="3">debugging. </text>
+<text top="622" left="108" width="8" height="22" font="14">•</text>
+<text top="624" left="116" width="5" height="20" font="15"> </text>
+<text top="624" left="135" width="487" height="20" font="3">Enable CloudWatch logging for AWS Lambda function execution. </text>
+<text top="656" left="108" width="8" height="22" font="14">•</text>
+<text top="658" left="116" width="5" height="20" font="15"> </text>
+<text top="658" left="135" width="567" height="20" font="3"> Capture logs for incoming requests, processed tweets, and prediction outputs. </text>
+<text top="690" left="108" width="8" height="22" font="14">•</text>
+<text top="692" left="116" width="5" height="20" font="15"> </text>
+<text top="692" left="135" width="424" height="20" font="3"> Monitor logs to detect anomalies or unexpected behavior. </text>
+<text top="725" left="108" width="8" height="22" font="14">•</text>
+<text top="726" left="116" width="5" height="20" font="15"> </text>
+<text top="727" left="135" width="417" height="20" font="3"> Use logs to debug errors and maintain system reliability. </text>
+<text top="759" left="81" width="356" height="20" font="1"><b>Step 7: Implement Audit Logging Mechanism </b></text>
+<text top="792" left="135" width="588" height="20" font="3">An audit system is implemented to track system usage and ensure accountability. </text>
+<text top="824" left="113" width="8" height="22" font="14">•</text>
+<text top="826" left="121" width="5" height="20" font="15"> </text>
+<text top="826" left="140" width="513" height="20" font="3">Log details such as timestamp, request source, and processing activity. </text>
+<text top="858" left="113" width="8" height="22" font="14">•</text>
+<text top="860" left="121" width="5" height="20" font="15"> </text>
+<text top="860" left="140" width="441" height="20" font="3">Maintain records of tweet processing and API access events. </text>
+<text top="892" left="113" width="8" height="22" font="14">•</text>
+<text top="894" left="121" width="5" height="20" font="15"> </text>
+<text top="894" left="140" width="423" height="20" font="3"> Track which component (EC2/Lambda) handled the data. </text>
+<text top="926" left="113" width="8" height="22" font="14">•</text>
+<text top="928" left="121" width="5" height="20" font="15"> </text>
+<text top="929" left="140" width="381" height="20" font="3"> Use logs for auditing and troubleshooting purposes. </text>
+<text top="961" left="81" width="323" height="20" font="1"><b>Step 8: Validate Security Implementation </b></text>
+<text top="994" left="135" width="504" height="20" font="3">The overall system security is verified through testing and validation. </text>
+<text top="1026" left="113" width="8" height="22" font="14">•</text>
+<text top="1028" left="121" width="5" height="20" font="15"> </text>
+<text top="1028" left="140" width="358" height="20" font="3">Ensure API keys are not exposed in code or logs. </text>
+<text top="1060" left="113" width="8" height="22" font="14">•</text>
+<text top="1062" left="121" width="5" height="20" font="15"> </text>
+<text top="1062" left="140" width="435" height="20" font="3"> Verify IAM roles are correctly configured and functioning. </text>
+<text top="1094" left="113" width="8" height="22" font="14">•</text>
+<text top="1096" left="121" width="5" height="20" font="15"> </text>
+<text top="1097" left="140" width="497" height="20" font="3"> Confirm that only authorized access is allowed to system resources. </text>
+<text top="1128" left="113" width="8" height="22" font="14">•</text>
+<text top="1130" left="121" width="5" height="20" font="15"> </text>
+<text top="1131" left="140" width="550" height="20" font="3"> Check that logging and monitoring mechanisms are capturing all activities. </text>
+</page>
+<page number="30" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="656" left="81" width="741" height="377" src="--30_1.jpg"/>
+<text top="82" left="129" width="119" height="20" font="22"><b>Security Layer </b></text>
+<text top="82" left="331" width="106" height="20" font="22"><b>AWS Service </b></text>
+<text top="82" left="582" width="159" height="20" font="22"><b>Protection Provided </b></text>
+<text top="114" left="89" width="35" height="20" font="1"><b>API </b></text>
+<text top="114" left="125" width="5" height="20" font="3"> </text>
+<text top="114" left="129" width="155" height="20" font="1"><b>Credential Security </b></text>
+<text top="114" left="300" width="98" height="20" font="3">Environment </text>
+<text top="135" left="300" width="122" height="20" font="3">Variables (EC2) </text>
+<text top="114" left="480" width="363" height="20" font="3">Twitter/X  API  keys  are  securely  stored  without </text>
+<text top="135" left="480" width="320" height="20" font="3">hardcoding, preventing unauthorized access </text>
+<text top="178" left="89" width="173" height="20" font="1"><b>Encryption in Transit </b></text>
+<text top="178" left="300" width="168" height="20" font="3">HTTPS (Web Access / </text>
+<text top="199" left="300" width="81" height="20" font="3">API Calls) </text>
+<text top="178" left="480" width="363" height="20" font="3">Secure communication between client, EC2, and </text>
+<text top="199" left="480" width="290" height="20" font="3">APIs using encrypted data transmission </text>
+<text top="242" left="89" width="140" height="20" font="1"><b>Identity &amp; Access </b></text>
+<text top="242" left="300" width="85" height="20" font="3">IAM Roles </text>
+<text top="242" left="480" width="359" height="20" font="3">EC2  and  Lambda  access  controlled  using  role-</text>
+<text top="263" left="480" width="329" height="20" font="3">based permissions with least-privilege policy </text>
+<text top="306" left="89" width="140" height="20" font="1"><b>Network Security </b></text>
+<text top="306" left="300" width="159" height="20" font="3">EC2 Security Groups </text>
+<text top="306" left="480" width="363" height="20" font="3">Firewall  configuration  allowing  only  ports  22 </text>
+<text top="326" left="480" width="363" height="20" font="3">(SSH), 80 (HTTP), and 5000 (App), blocking all </text>
+<text top="347" left="480" width="48" height="20" font="3">others </text>
+<text top="377" left="89" width="151" height="20" font="1"><b>Serverless Security </b></text>
+<text top="377" left="300" width="108" height="20" font="3">AWS Lambda </text>
+<text top="398" left="300" width="116" height="20" font="3">Execution Role </text>
+<text top="377" left="480" width="363" height="20" font="3">Secure  execution  of  tweet  processing  with </text>
+<text top="398" left="480" width="309" height="20" font="3">controlled permissions and logging access </text>
+<text top="441" left="89" width="163" height="20" font="1"><b>Application Security </b></text>
+<text top="441" left="300" width="67" height="20" font="3">Backend </text>
+<text top="441" left="388" width="80" height="20" font="3">Validation </text>
+<text top="461" left="300" width="55" height="20" font="3">(Flask) </text>
+<text top="441" left="480" width="363" height="20" font="3">Prevents  invalid  or  malicious  input  through </text>
+<text top="461" left="480" width="309" height="20" font="3">request validation and protected endpoints </text>
+<text top="504" left="89" width="116" height="20" font="1"><b>Audit Logging </b></text>
+<text top="504" left="300" width="44" height="20" font="3">AWS </text>
+<text top="504" left="373" width="95" height="20" font="3">CloudWatch </text>
+<text top="525" left="300" width="41" height="20" font="3">Logs </text>
+<text top="504" left="480" width="363" height="20" font="3">Tracks  Lambda  execution,  request  logs,  and </text>
+<text top="525" left="480" width="334" height="20" font="3">system activity for monitoring and debugging </text>
+<text top="568" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="598" left="360" width="177" height="20" font="1"><b>IMPLEMENTATION </b></text>
+<text top="627" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1017" left="822" width="5" height="20" font="1"><b> </b></text>
+<text top="1043" left="101" width="696" height="20" font="1"><b>Figure 8.1: Secure Credential Management and Runtime Audit Logging Workflow for the </b></text>
+<text top="1063" left="350" width="197" height="20" font="1"><b>Brand Protection System </b></text>
+<text top="1093" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1123" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1152" left="81" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="31" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="170" left="81" width="714" height="385" src="--31_1.jpg"/>
+<image top="683" left="101" width="692" height="389" src="--31_2.jpg"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="127" height="20" font="1"><b>8.2. Screenshots </b></text>
+<text top="141" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="539" left="795" width="5" height="20" font="1"><b> </b></text>
+<text top="565" left="100" width="697" height="20" font="1"><b>Screenshot 1: Manual Text Input Interface for Sentiment Analysis in BrandGuard System </b></text>
+<text top="595" left="447" width="5" height="20" font="3"> </text>
+<text top="624" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="654" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1056" left="793" width="5" height="20" font="1"><b> </b></text>
+<text top="1082" left="93" width="712" height="20" font="1"><b>Screenshot 2: Sentiment Analysis Result Showing Positive Classification for User Input Text </b></text>
+<text top="1112" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1141" left="447" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="32" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="140" left="81" width="714" height="391" src="--32_1.jpg"/>
+<image top="660" left="95" width="702" height="401" src="--32_2.png"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="516" left="795" width="5" height="20" font="1"><b> </b></text>
+<text top="542" left="102" width="694" height="20" font="1"><b>Screenshot 3: Sentiment Analysis Result Showing Negative Classification with Confidence </b></text>
+<text top="571" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="601" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="631" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1044" left="798" width="5" height="20" font="3"> </text>
+<text top="1070" left="113" width="671" height="20" font="1"><b>Screenshot 4: Sentiment Analysis Result Showing Neutral Classification for Input Text </b></text>
+<text top="1100" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1129" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="1159" left="447" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="33" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="81" left="104" width="685" height="406" src="--33_1.jpg"/>
+<image top="665" left="81" width="728" height="396" src="--33_2.png"/>
+<text top="471" left="789" width="5" height="20" font="1"><b> </b></text>
+<text top="497" left="110" width="678" height="20" font="1"><b>Screenshot 5: Real-Time Sentiment Dashboard Displaying Brand Mood and Live Tweet </b></text>
+<text top="518" left="394" width="109" height="20" font="1"><b>Classification </b></text>
+<text top="547" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="577" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="607" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="636" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1045" left="809" width="5" height="20" font="1"><b> </b></text>
+<text top="1071" left="97" width="702" height="20" font="1"><b>Screenshot 6: Live Twitter Feed Showing Continuous Sentiment Classification of Incoming </b></text>
+<text top="1092" left="420" width="59" height="20" font="1"><b>Tweets </b></text>
+<text top="1122" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1151" left="81" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="34" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="170" left="81" width="732" height="395" src="--34_1.jpg"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="141" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="549" left="813" width="5" height="20" font="1"><b> </b></text>
+<text top="574" left="89" width="719" height="20" font="1"><b>Screenshot 7: System Pipeline Showing Data Input, Sentiment Processing, and Result Output </b></text>
+<text top="595" left="428" width="42" height="20" font="1"><b>Flow </b></text>
+<text top="625" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="655" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="684" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="714" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="744" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="773" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="803" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="833" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="862" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="892" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="922" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="952" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="981" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1011" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1041" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1070" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1100" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1130" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="1159" left="81" width="5" height="20" font="1"><b> </b></text>
+</page>
+<page number="35" position="absolute" top="0" left="0" height="1262" width="892">
+<image top="140" left="201" width="490" height="697" src="--35_1.jpg"/>
+<text top="82" left="81" width="5" height="20" font="1"><b> </b></text>
+<text top="111" left="81" width="170" height="20" font="1"><b>8.3. Activity Diagram </b></text>
+<text top="822" left="692" width="5" height="20" font="1"><b> </b></text>
+<text top="848" left="104" width="690" height="20" font="1"><b>Figure 8.2: Cloud Security Workflow for API Key Protection, Audit Logging, and Threat </b></text>
+<text top="868" left="310" width="278" height="20" font="1"><b>Monitoring in Brand Safety System </b></text>
+<text top="898" left="447" width="5" height="20" font="1"><b> </b></text>
+<text top="928" left="81" width="80" height="20" font="1"><b>8.4. Result</b></text>
+<text top="928" left="161" width="5" height="20" font="3"> </text>
+<text top="958" left="135" width="682" height="20" font="3">The Brand Guard system is fully operational and accessible via the EC2 public IP. Real-time </text>
+<text top="989" left="81" width="735" height="20" font="3">tweet collection, preprocessing, and sentiment analysis are working correctly through API Gateway </text>
+<text top="1020" left="81" width="735" height="20" font="3">and Lambda integration. The system successfully classifies tweets and detects toxic content with live </text>
+<text top="1051" left="81" width="735" height="20" font="3">dashboard updates. Security features including IAM roles, API key protection, security groups, and </text>
+<text top="1082" left="81" width="736" height="20" font="3">CloudWatch logging are properly implemented and verified through end-to-end testing. Venkatesh </text>
+<text top="1113" left="81" width="735" height="20" font="3">(23UCC033,  CCE  department)  confirmed  a  correct  prediction  of  Ready  with  assessment  score </text>
+<text top="1144" left="81" width="630" height="20" font="3">77.28/100, with all scores displayed correctly in the dashboard and student detail page. </text>
+</page>
+<page number="36" position="absolute" top="0" left="0" height="1262" width="892">
+<text top="82" left="81" width="169" height="23" font="0"><b>9. CONCLUSION </b></text>
+<text top="115" left="81" width="5" height="20" font="3"> </text>
+<text top="145" left="81" width="735" height="20" font="3">The  Social  Media  Sentiment  and  Brand  Safety  System  developed  in  this  project  demonstrates  a </text>
+<text top="176" left="81" width="735" height="20" font="3">comprehensive integration of cloud computing, machine learning, and real-time data processing into </text>
+<text top="207" left="81" width="735" height="20" font="3">a unified and production-ready solution. The system was designed, implemented, and validated across </text>
+<text top="238" left="81" width="735" height="20" font="3">multiple  modules,  each  contributing  to  the  overall  objective  of  automated  brand  monitoring  and </text>
+<text top="269" left="81" width="273" height="20" font="3">protection on social media platforms. </text>
+<text top="309" left="81" width="735" height="20" font="3">The  cloud  foundation  module  established  a  reliable  infrastructure  using  an  AWS  EC2  instance, </text>
+<text top="340" left="81" width="735" height="20" font="3">enabling deployment of the backend application and seamless integration with the Twitter/X API for </text>
+<text top="371" left="81" width="735" height="20" font="3">continuous real-time data ingestion. Building upon this, the data engineering module implemented an </text>
+<text top="402" left="81" width="735" height="20" font="3">efficient  data  processing  pipeline  using  AWS  Lambda,  where  incoming  tweets  were  cleaned, </text>
+<text top="433" left="81" width="736" height="20" font="3">transformed, and structured to ensure high-quality input for analysis. This pipeline enabled low-latency </text>
+<text top="464" left="81" width="585" height="20" font="3">processing and maintained consistency between raw and processed data streams. </text>
+<text top="504" left="81" width="735" height="20" font="3">The machine learning module focused on the development and deployment of a sentiment analysis </text>
+<text top="535" left="81" width="735" height="20" font="3">model capable of classifying social media text into positive, negative, and neutral categories while also </text>
+<text top="566" left="81" width="690" height="20" font="3">identifying toxic or harmful content. The model achieved an overall accuracy of approximately </text>
+<text top="566" left="772" width="36" height="20" font="1"><b>93%</b></text>
+<text top="566" left="808" width="9" height="20" font="3">, </text>
+<text top="597" left="81" width="735" height="20" font="3">demonstrating  reliable  performance  in  real-time  prediction  scenarios.  The  trained  model  was </text>
+<text top="628" left="81" width="735" height="20" font="3">integrated with the backend application, enabling dynamic analysis of incoming tweets and immediate </text>
+<text top="659" left="81" width="156" height="20" font="3">generation of results. </text>
+<text top="699" left="81" width="735" height="20" font="3">The  cloud  security  module  ensured  that  the  system  operates  within  a  secure  and  controlled </text>
+<text top="731" left="81" width="735" height="20" font="3">environment. Sensitive credentials such as API keys were managed using environment variables, while </text>
+<text top="761" left="81" width="735" height="20" font="3">IAM  roles  enforced  role-based  access  control  following  the  principle  of  least  privilege.  Network </text>
+<text top="793" left="81" width="735" height="20" font="3">security  was  maintained  through  EC2  security  group  configurations,  and  system  activity  was </text>
+<text top="824" left="81" width="732" height="20" font="3">continuously monitored using CloudWatch logs, providing auditability and operational transparency. </text>
+<text top="864" left="81" width="736" height="20" font="3">From an implementation perspective, the system successfully performs end-to-end processing, starting </text>
+<text top="895" left="81" width="735" height="20" font="3">from real-time tweet collection, followed by preprocessing, sentiment classification, and visualization </text>
+<text top="926" left="81" width="735" height="20" font="3">through an interactive dashboard. Both  manual  text  analysis and live tweet  analysis functionalities </text>
+<text top="957" left="81" width="548" height="20" font="7">were verified, confirming the system’s ability to  deliver accurate  and real</text>
+<text top="957" left="630" width="187" height="20" font="3">-time insights  into brand </text>
+<text top="988" left="81" width="79" height="20" font="3">sentiment. </text>
+<text top="1028" left="81" width="735" height="20" font="3">Overall, this project  validates the effectiveness  of integrating modern cloud services with  machine </text>
+<text top="1059" left="81" width="735" height="20" font="3">learning  techniques  to  address  real-world  challenges  in  social  media  monitoring.  The  system  is </text>
+<text top="1090" left="81" width="736" height="20" font="3">scalable  and  can  be  extended  further  by  incorporating  advanced  NLP  models,  multi-platform </text>
+<text top="1121" left="81" width="735" height="20" font="3">integration, and automated content moderation mechanisms. This work provides a strong foundation </text>
+<text top="1152" left="81" width="605" height="20" font="3">for intelligent, secure, and real-time brand safety solutions in the digital ecosystem. </text>
+</page>
+</pdf2xml>

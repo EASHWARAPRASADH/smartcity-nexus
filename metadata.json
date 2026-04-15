@@ -1,0 +1,5 @@
+{
+  "name": "Smart City Nexus",
+  "description": "A live mini-world simulation of a smart city with traffic, pollution sensors, and AI-powered predictions.",
+  "requestFramePermissions": []
+}

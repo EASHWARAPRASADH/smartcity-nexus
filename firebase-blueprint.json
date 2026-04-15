@@ -1,0 +1,86 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile and role information.",
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": ["guest", "operator", "admin"],
+          "description": "The role of the user."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "User's email address."
+        }
+      },
+      "required": ["role", "email"]
+    },
+    "Telemetry": {
+      "title": "Telemetry",
+      "description": "Real-time traffic and pollution data from sensors.",
+      "type": "object",
+      "properties": {
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When the data was recorded."
+        },
+        "cars": {
+          "type": "number",
+          "description": "Total active cars."
+        },
+        "congestion": {
+          "type": "number",
+          "description": "Average congestion level (0-1)."
+        },
+        "pollution": {
+          "type": "number",
+          "description": "Average pollution level (0-1)."
+        }
+      },
+      "required": ["timestamp", "cars", "congestion", "pollution"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Log of user access to sensor data and reports.",
+      "type": "object",
+      "properties": {
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When the action occurred."
+        },
+        "userId": {
+          "type": "string",
+          "description": "The ID of the user performing the action."
+        },
+        "action": {
+          "type": "string",
+          "description": "The action performed (e.g., 'view_dashboard', 'generate_report')."
+        },
+        "resource": {
+          "type": "string",
+          "description": "The resource accessed."
+        }
+      },
+      "required": ["timestamp", "userId", "action", "resource"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Stores user profiles and roles."
+    },
+    "/telemetry/{telemetryId}": {
+      "schema": { "$ref": "#/entities/Telemetry" },
+      "description": "Stores streamed telemetry data."
+    },
+    "/audit_logs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Stores audit logs for access tracking."
+    }
+  }
+}

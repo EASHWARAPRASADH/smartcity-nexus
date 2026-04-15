@@ -1,0 +1,35 @@
+[
+  {
+    "timestamp": "2026-03-25T07:21:31.441Z",
+    "action": "login",
+    "userId": "admin@smartcity.com",
+    "resource": "auth",
+    "details": {
+      "role": "admin"
+    }
+  },
+  {
+    "timestamp": "2026-03-25T07:21:44.544Z",
+    "action": "train_model",
+    "userId": "admin@smartcity.com",
+    "resource": "model"
+  },
+  {
+    "timestamp": "2026-03-25T07:23:43.201Z",
+    "action": "predict",
+    "userId": "admin@smartcity.com",
+    "resource": "prediction",
+    "details": {
+      "input": {
+        "hour": 0.3,
+        "cars": 0.5,
+        "weather": 0.8
+      },
+      "output": {
+        "congestion": 0.48884233832359314,
+        "pollution": 0.54367995262146,
+        "recommendedAction": 0
+      }
+    }
+  }
+]
